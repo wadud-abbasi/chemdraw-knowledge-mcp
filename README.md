@@ -75,6 +75,8 @@ After installation, run `.venv/Scripts/python -m unittest discover -s tests -v` 
 
 ## Credits and licensing
 
+The original server integration, knowledge-tree code, and validators in this repository are available under the [MIT License](LICENSE). Dependencies, the upstream skills, and IUPAC source material retain their own terms.
+
 - **Hiu Fung Kevin Lee** created the original CDXML toolkit that powers structure and reaction handling. [Original cdxml-toolkit](https://github.com/leehiufung911/cdxml-toolkit)
 - **Zichen Wang (ZiChenWang114514)** maintains the community toolkit and created the **chemdraw** and **chemdraw-figures** skills. Original toolkit code carries Lee’s MIT license. Wang’s community additions carry PolyForm Strict 1.0.0, and the upstream project specifies CC BY-NC-ND 4.0 for its authored documentation and related materials. The installer fetches the toolkit from upstream. [ChemDraw Skill licensing](https://github.com/ZiChenWang114514/chemdraw-skill/blob/07c76c4b8af1bf8efff79c87efbb96911cd02e2e/LICENSE) · [Toolkit notices](https://github.com/ZiChenWang114514/chemdraw-skill/blob/07c76c4b8af1bf8efff79c87efbb96911cd02e2e/toolkit/NOTICE.md)
 - **IUPAC** published the depiction recommendations, prepared for publication by **Jonathan Brecher**, with web editions prepared by **G. P. Moss**. Each indexed rule links to the original. The validators and local layout thresholds are this project’s implementation. [Structure diagrams (2008)](https://iupac.qmul.ac.uk/drawing/drawing.html) · [Stereochemistry (2006)](https://iupac.qmul.ac.uk/drawing/stereo.html)

@@ -7,6 +7,8 @@ name = "chemdraw-knowledge-mcp"
 version = "0.1.0"
 description = "A ChemDraw MCP server with a source-linked IUPAC depiction knowledge tree"
 readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE"]
 requires-python = ">=3.11,<3.14"
 dependencies = [
     "cdxml-toolkit-community[windows] @ git+https://github.com/ZiChenWang114514/chemdraw-skill.git@07c76c4b8af1bf8efff79c87efbb96911cd02e2e#subdirectory=toolkit",
