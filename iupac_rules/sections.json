@@ -1,0 +1,3629 @@
+{
+ "GR-0": {
+  "title": "INTRODUCTION",
+  "source": "https://iupac.qmul.ac.uk/drawing/drawing.html#GR0",
+  "year": 2008,
+  "figures": [
+   "GRgif/GR0a.gif",
+   "GRgif/GR0b.gif",
+   "GRgif/GR0c.gif",
+   "GRgif/GR0d.gif",
+   "GRgif/GR0e.gif",
+   "GRgif/GR0f.gif"
+  ],
+  "references": []
+ },
+ "GR-0.1": {
+  "title": "Overview",
+  "source": "https://iupac.qmul.ac.uk/drawing/drawing.html#GR01",
+  "year": 2008,
+  "figures": [],
+  "references": [
+   "GR-0",
+   "GR-1",
+   "GR-2",
+   "GR-3",
+   "GR-4",
+   "GR-5",
+   "GR-6",
+   "GR-7",
+   "GR-8"
+  ]
+ },
+ "GR-0.2": {
+  "title": "Presentation media",
+  "source": "https://iupac.qmul.ac.uk/drawing/drawing.html#GR02",
+  "year": 2008,
+  "figures": [],
+  "references": []
+ },
+ "GR-0.3": {
+  "title": "Text",
+  "source": "https://iupac.qmul.ac.uk/drawing/drawing.html#GR03",
+  "year": 2008,
+  "figures": [
+   "GRgif/GR03a.gif",
+   "GRgif/GR03b.gif",
+   "GRgif/GR03c.gif",
+   "GRgif/GR03d.gif",
+   "GRgif/GR03e.gif",
+   "GRgif/GR03f.gif",
+   "GRgif/GR03g.gif",
+   "GRgif/GR03h.gif",
+   "GRgif/GR03i.gif"
+  ],
+  "references": [
+   "GR-1.1",
+   "GR-2.2"
+  ]
+ },
+ "GR-0.4": {
+  "title": "Lines",
+  "source": "https://iupac.qmul.ac.uk/drawing/drawing.html#GR04",
+  "year": 2008,
+  "figures": [
+   "GRgif/GR04a.gif",
+   "GRgif/GR04b.gif",
+   "GRgif/GR04c.gif"
+  ],
+  "references": [
+   "GR-0.3"
+  ]
+ },
+ "GR-0.5": {
+  "title": "Colors",
+  "source": "https://iupac.qmul.ac.uk/drawing/drawing.html#GR05",
+  "year": 2008,
+  "figures": [],
+  "references": []
+ },
+ "GR-0.6": {
+  "title": "Size of diagrams",
+  "source": "https://iupac.qmul.ac.uk/drawing/drawing.html#GR06",
+  "year": 2008,
+  "figures": [
+   "GRgif/GR06a.gif",
+   "GRgif/GR06b.gif",
+   "GRgif/GR06c.gif",
+   "GRgif/GR06d.gif",
+   "GRgif/GR06e.gif",
+   "GRgif/GR06f.gif",
+   "GRgif/GR06g.gif",
+   "GRgif/GR06h.gif",
+   "GRgif/GR06i.gif",
+   "GRgif/GR06j.gif",
+   "GRgif/GR06k.gif",
+   "GRgif/GR06l.gif",
+   "GRgif/GR06m.gif",
+   "GRgif/GR06n.gif"
+  ],
+  "references": [
+   "GR-0.2",
+   "GR-0.3",
+   "GR-2.2",
+   "GR-2.3",
+   "GR-3.6"
+  ]
+ },
+ "GR-1": {
+  "title": "BONDS",
+  "source": "https://iupac.qmul.ac.uk/drawing/drawing.html#GR1",
+  "year": 2008,
+  "figures": [],
+  "references": [
+   "GR-1.7"
+  ]
+ },
+ "GR-1.1": {
+  "title": "Bond lengths",
+  "source": "https://iupac.qmul.ac.uk/drawing/drawing.html#GR11",
+  "year": 2008,
+  "figures": [
+   "GRgif/GR11a.gif",
+   "GRgif/GR11b.gif",
+   "GRgif/GR11c.gif",
+   "GRgif/GR11d.gif",
+   "GRgif/GR11e.gif",
+   "GRgif/GR11f.gif",
+   "GRgif/GR11g.gif"
+  ],
+  "references": []
+ },
+ "GR-1.2": {
+  "title": "Bond widths",
+  "source": "https://iupac.qmul.ac.uk/drawing/drawing.html#GR12",
+  "year": 2008,
+  "figures": [
+   "GRgif/GR12a.gif",
+   "GRgif/GR12b.gif",
+   "GRgif/GR12c.gif"
+  ],
+  "references": []
+ },
+ "GR-1.3": {
+  "title": "Bond patterns",
+  "source": "https://iupac.qmul.ac.uk/drawing/drawing.html#GR13",
+  "year": 2008,
+  "figures": [
+   "GRgif/GR13a.gif",
+   "GRgif/GR13b.gif",
+   "GRgif/GR13c.gif"
+  ],
+  "references": []
+ },
+ "GR-1.4": {
+  "title": "Terminal single bonds",
+  "source": "https://iupac.qmul.ac.uk/drawing/drawing.html#GR14",
+  "year": 2008,
+  "figures": [
+   "GRgif/GR14a.gif",
+   "GRgif/GR14b.gif",
+   "GRgif/GR14c.gif",
+   "GRgif/GR14d.gif"
+  ],
+  "references": [
+   "GR-2.1.2",
+   "GR-9"
+  ]
+ },
+ "GR-1.5": {
+  "title": "Bonds with bends",
+  "source": "https://iupac.qmul.ac.uk/drawing/drawing.html#GR15",
+  "year": 2008,
+  "figures": [
+   "GRgif/GR15a.gif",
+   "GRgif/GR15b.gif",
+   "GRgif/GR15c.gif",
+   "GRgif/GR15d.gif",
+   "GRgif/GR15e.gif",
+   "GRgif/GR15f.gif",
+   "GRgif/GR15g.gif",
+   "GRgif/GR15h.gif",
+   "GRgif/GR15i.gif"
+  ],
+  "references": [
+   "GR-2.2.1"
+  ]
+ },
+ "GR-1.6": {
+  "title": "Multiple bonds",
+  "source": "https://iupac.qmul.ac.uk/drawing/drawing.html#GR16",
+  "year": 2008,
+  "figures": [
+   "GRgif/GR16a.gif",
+   "GRgif/GR16b.gif"
+  ],
+  "references": []
+ },
+ "GR-1.7": {
+  "title": "Coordination bonds",
+  "source": "https://iupac.qmul.ac.uk/drawing/drawing.html#GR17",
+  "year": 2008,
+  "figures": [],
+  "references": []
+ },
+ "GR-1.7.1": {
+  "title": "Coordination bonds to single atoms",
+  "source": "https://iupac.qmul.ac.uk/drawing/drawing.html#GR171",
+  "year": 2008,
+  "figures": [
+   "GRgif/GR171a.gif",
+   "GRgif/GR171b.gif",
+   "GRgif/GR171c.gif",
+   "GRgif/GR171d.gif",
+   "GRgif/GR171e.gif",
+   "GRgif/GR171f.gif",
+   "GRgif/GR171g.gif"
+  ],
+  "references": []
+ },
+ "GR-1.7.2": {
+  "title": "Coordination bonds to contiguous atoms",
+  "source": "https://iupac.qmul.ac.uk/drawing/drawing.html#GR172",
+  "year": 2008,
+  "figures": [
+   "GRgif/GR172a.gif",
+   "GRgif/GR172b.gif",
+   "GRgif/GR172c.gif",
+   "GRgif/GR172d.gif",
+   "GRgif/GR172e.gif",
+   "GRgif/GR172f.gif",
+   "GRgif/GR172g.gif",
+   "GRgif/GR172h.gif",
+   "GRgif/GR172i.gif",
+   "GRgif/GR172j.gif",
+   "GRgif/GR172k.gif",
+   "GRgif/GR172l.gif",
+   "GRgif/GR172m.gif",
+   "GRgif/GR172n.gif",
+   "GRgif/GR172o.gif"
+  ],
+  "references": [
+   "GR-6.5"
+  ]
+ },
+ "GR-1.8": {
+  "title": "Partial bonds",
+  "source": "https://iupac.qmul.ac.uk/drawing/drawing.html#GR18",
+  "year": 2008,
+  "figures": [
+   "GRgif/GR18a.gif",
+   "GRgif/GR18b.gif",
+   "GRgif/GR18c.gif"
+  ],
+  "references": []
+ },
+ "GR-1.9": {
+  "title": "Multi-center bonds",
+  "source": "https://iupac.qmul.ac.uk/drawing/drawing.html#GR19",
+  "year": 2008,
+  "figures": [
+   "GRgif/GR19a.gif",
+   "GRgif/GR19b.gif",
+   "GRgif/GR19c.gif",
+   "GRgif/GR19d.gif"
+  ],
+  "references": [
+   "GR-1.7.2"
+  ]
+ },
+ "GR-1.10": {
+  "title": "Sidedness of double bonds",
+  "source": "https://iupac.qmul.ac.uk/drawing/drawing.html#GR110",
+  "year": 2008,
+  "figures": [
+   "GRgif/GR110a.gif",
+   "GRgif/GR110b.gif",
+   "GRgif/GR110c.gif",
+   "GRgif/GR110d.gif",
+   "GRgif/GR110e.gif",
+   "GRgif/GR110f.gif",
+   "GRgif/GR110g.gif",
+   "GRgif/GR110h.gif",
+   "GRgif/GR110i.gif"
+  ],
+  "references": []
+ },
+ "GR-1.10.1": {
+  "title": "Double bonds with asymmetric substitution",
+  "source": "https://iupac.qmul.ac.uk/drawing/drawing.html#GR1101",
+  "year": 2008,
+  "figures": [
+   "GRgif/GR1101a.gif",
+   "GRgif/GR1101b.gif",
+   "GRgif/GR1101c.gif",
+   "GRgif/GR1101d.gif",
+   "GRgif/GR1101e.gif"
+  ],
+  "references": []
+ },
+ "GR-1.10.2": {
+  "title": "Double bonds with two substituents on one end, and no substituents on the other",
+  "source": "https://iupac.qmul.ac.uk/drawing/drawing.html#GR1102",
+  "year": 2008,
+  "figures": [
+   "GRgif/GR1102a.gif",
+   "GRgif/GR1102b.gif",
+   "GRgif/GR1102c.gif"
+  ],
+  "references": []
+ },
+ "GR-1.10.3": {
+  "title": "trans-Double bonds with one substituent on each end",
+  "source": "https://iupac.qmul.ac.uk/drawing/drawing.html#GR1103",
+  "year": 2008,
+  "figures": [
+   "GRgif/GR1103a.gif",
+   "GRgif/GR1103b.gif",
+   "GRgif/GR1103c.gif",
+   "GRgif/GR1103d.gif",
+   "GRgif/GR1103e.gif",
+   "GRgif/GR1103f.gif"
+  ],
+  "references": []
+ },
+ "GR-1.10.4": {
+  "title": "Double bonds with four substituents",
+  "source": "https://iupac.qmul.ac.uk/drawing/drawing.html#GR1104",
+  "year": 2008,
+  "figures": [
+   "GRgif/GR1104a.gif",
+   "GRgif/GR1104b.gif",
+   "GRgif/GR1104c.gif",
+   "GRgif/GR1104d.gif",
+   "GRgif/GR1104e.gif",
+   "GRgif/GR1104f.gif",
+   "GRgif/GR1104g.gif",
+   "GRgif/GR1104h.gif",
+   "GRgif/GR1104i.gif",
+   "GRgif/GR1104j.gif",
+   "GRgif/GR1104k.gif",
+   "GRgif/GR1104l.gif",
+   "GRgif/GR1104m.gif",
+   "GRgif/GR1104n.gif",
+   "GRgif/GR1104o.gif",
+   "GRgif/GR1104p.gif",
+   "GRgif/GR1104q.gif",
+   "GRgif/GR1104r.gif",
+   "GRgif/GR1104s.gif",
+   "GRgif/GR1104t.gif"
+  ],
+  "references": []
+ },
+ "GR-2": {
+  "title": "ATOM LABELS AND OTHER CHEMICALLY SIGNIFICANT TEXT",
+  "source": "https://iupac.qmul.ac.uk/drawing/drawing.html#GR2",
+  "year": 2008,
+  "figures": [],
+  "references": []
+ },
+ "GR-2.1": {
+  "title": "Elemental atom labels",
+  "source": "https://iupac.qmul.ac.uk/drawing/drawing.html#GR21",
+  "year": 2008,
+  "figures": [
+   "GRgif/GR21a.gif",
+   "GRgif/GR21b.gif"
+  ],
+  "references": []
+ },
+ "GR-2.1.1": {
+  "title": "Hydrogen atoms",
+  "source": "https://iupac.qmul.ac.uk/drawing/drawing.html#GR211",
+  "year": 2008,
+  "figures": [
+   "GRgif/GR211a.gif",
+   "GRgif/GR211b.gif",
+   "GRgif/GR211c.gif",
+   "GRgif/GR211d.gif",
+   "GRgif/GR211e.gif",
+   "GRgif/GR211f.gif",
+   "GRgif/GR211g.gif",
+   "GRgif/GR211h.gif",
+   "GRgif/GR211i.gif",
+   "GRgif/GR211j.gif"
+  ],
+  "references": []
+ },
+ "GR-2.1.2": {
+  "title": "Labeling of carbon atoms",
+  "source": "https://iupac.qmul.ac.uk/drawing/drawing.html#GR212",
+  "year": 2008,
+  "figures": [
+   "GRgif/GR212a.gif",
+   "GRgif/GR212b.gif",
+   "GRgif/GR212c.gif",
+   "GRgif/GR212d.gif",
+   "GRgif/GR212e.gif",
+   "GRgif/GR212f.gif",
+   "GRgif/GR212g.gif",
+   "GRgif/GR212h.gif",
+   "GRgif/GR212i.gif",
+   "GRgif/GR212j.gif",
+   "GRgif/GR212k.gif",
+   "GRgif/GR212l.gif",
+   "GRgif/GR212m.gif",
+   "GRgif/GR212n.gif",
+   "GRgif/GR212o.gif",
+   "GRgif/GR212p.gif",
+   "GRgif/GR212q.gif",
+   "GRgif/GR212r.gif",
+   "GRgif/GR212s.gif",
+   "GRgif/GR212t.gif",
+   "GRgif/GR212u.gif",
+   "GRgif/GR212v.gif",
+   "GRgif/GR212w.gif",
+   "GRgif/GR212x.gif",
+   "GRgif/GR212y.gif",
+   "GRgif/GR212z.gif",
+   "GRgif/GR212aa.gif",
+   "GRgif/GR212ab.gif",
+   "GRgif/GR212ac.gif"
+  ],
+  "references": [
+   "GR-2.1.1"
+  ]
+ },
+ "GR-2.1.3": {
+  "title": "Isotopes",
+  "source": "https://iupac.qmul.ac.uk/drawing/drawing.html#GR213",
+  "year": 2008,
+  "figures": [
+   "GRgif/GR213a.gif",
+   "GRgif/GR213b.gif",
+   "GRgif/GR213c.gif",
+   "GRgif/GR213d.gif",
+   "GRgif/GR213e.gif",
+   "GRgif/GR213f.gif",
+   "GRgif/GR213g.gif",
+   "GRgif/GR213h.gif",
+   "GRgif/GR213i.gif",
+   "GRgif/GR213j.gif",
+   "GRgif/GR213k.gif",
+   "GRgif/GR213l.gif",
+   "GRgif/GR213m.gif",
+   "GRgif/GR213n.gif",
+   "GRgif/GR213o.gif",
+   "GRgif/GR213p.gif",
+   "GRgif/GR213q.gif"
+  ],
+  "references": []
+ },
+ "GR-2.1.4": {
+  "title": "Oxidation numbers",
+  "source": "https://iupac.qmul.ac.uk/drawing/drawing.html#GR214",
+  "year": 2008,
+  "figures": [],
+  "references": []
+ },
+ "GR-2.1.5": {
+  "title": "Positioning of atom labels",
+  "source": "https://iupac.qmul.ac.uk/drawing/drawing.html#GR215",
+  "year": 2008,
+  "figures": [
+   "GRgif/GR215a.gif",
+   "GRgif/GR215b.gif",
+   "GRgif/GR215c.gif",
+   "GRgif/GR215d.gif",
+   "GRgif/GR215e.gif",
+   "GRgif/GR215f.gif",
+   "GRgif/GR215g.gif",
+   "GRgif/GR215h.gif",
+   "GRgif/GR215i.gif",
+   "GRgif/GR215j.gif",
+   "GRgif/GR215k.gif",
+   "GRgif/GR215l.gif",
+   "GRgif/GR215m.gif",
+   "GRgif/GR215n.gif",
+   "GRgif/GR215o.gif",
+   "GRgif/GR215p.gif",
+   "GRgif/GR215q.gif",
+   "GRgif/GR215r.gif",
+   "GRgif/GR215s.gif"
+  ],
+  "references": []
+ },
+ "GR-2.1.6": {
+  "title": "Orientation of atom labels",
+  "source": "https://iupac.qmul.ac.uk/drawing/drawing.html#GR216",
+  "year": 2008,
+  "figures": [
+   "GRgif/GR216a.gif",
+   "GRgif/GR216b.gif",
+   "GRgif/GR216c.gif",
+   "GRgif/GR216d.gif",
+   "GRgif/GR216e.gif",
+   "GRgif/GR216f.gif",
+   "GRgif/GR216g.gif",
+   "GRgif/GR216h.gif",
+   "GRgif/GR216i.gif",
+   "GRgif/GR216j.gif",
+   "GRgif/GR216k.gif",
+   "GRgif/GR216l.gif",
+   "GRgif/GR216m.gif"
+  ],
+  "references": [
+   "GR-13"
+  ]
+ },
+ "GR-2.1.7": {
+  "title": "Multi-line atom labels",
+  "source": "https://iupac.qmul.ac.uk/drawing/drawing.html#GR217",
+  "year": 2008,
+  "figures": [
+   "GRgif/GR217a.gif",
+   "GRgif/GR217b.gif",
+   "GRgif/GR217c.gif",
+   "GRgif/GR217d.gif",
+   "GRgif/GR217e.gif",
+   "GRgif/GR217f.gif",
+   "GRgif/GR217g.gif",
+   "GRgif/GR217h.gif",
+   "GRgif/GR217i.gif",
+   "GRgif/GR217j.gif",
+   "GRgif/GR217k.gif",
+   "GRgif/GR217l.gif",
+   "GRgif/GR217m.gif",
+   "GRgif/GR217n.gif",
+   "GRgif/GR217o.gif",
+   "GRgif/GR217p.gif",
+   "GRgif/GR217q.gif",
+   "GRgif/GR217r.gif",
+   "GRgif/GR217s.gif",
+   "GRgif/GR217t.gif",
+   "GRgif/GR217u.gif",
+   "GRgif/GR217v.gif",
+   "GRgif/GR217w.gif",
+   "GRgif/GR217x.gif",
+   "GRgif/GR217y.gif"
+  ],
+  "references": []
+ },
+ "GR-2.2": {
+  "title": "Structural abbreviations",
+  "source": "https://iupac.qmul.ac.uk/drawing/drawing.html#GR22",
+  "year": 2008,
+  "figures": [
+   "GRgif/GR22a.gif",
+   "GRgif/GR22b.gif",
+   "GRgif/GR22c.gif",
+   "GRgif/GR22d.gif",
+   "GRgif/GR22e.gif",
+   "GRgif/GR22f.gif",
+   "GRgif/GR22g.gif",
+   "GRgif/GR22h.gif",
+   "GRgif/GR22i.gif",
+   "GRgif/GR22i2.gif",
+   "GRgif/GR22j.gif",
+   "GRgif/GR22k.gif",
+   "GRgif/GR22l.gif",
+   "GRgif/GR22m.gif",
+   "GRgif/GR22n.gif",
+   "GRgif/GR22o.gif",
+   "GRgif/GR22p.gif",
+   "GRgif/GR22q.gif"
+  ],
+  "references": []
+ },
+ "GR-2.2.1": {
+  "title": "Three-letter amino acid abbreviations",
+  "source": "https://iupac.qmul.ac.uk/drawing/drawing.html#GR221",
+  "year": 2008,
+  "figures": [
+   "GRgif/GR221a.gif",
+   "GRgif/GR221b.gif",
+   "GRgif/GR221c.gif"
+  ],
+  "references": [
+   "GR-1.5"
+  ]
+ },
+ "GR-2.2.2": {
+  "title": "Single-letter abbreviations",
+  "source": "https://iupac.qmul.ac.uk/drawing/drawing.html#GR222",
+  "year": 2008,
+  "figures": [
+   "GRgif/GR222a.gif",
+   "GRgif/GR222b.gif",
+   "GRgif/GR222c.gif",
+   "GRgif/GR222d.gif",
+   "GRgif/GR222e.gif",
+   "GRgif/GR222f.gif"
+  ],
+  "references": [
+   "GR-0.3"
+  ]
+ },
+ "GR-2.3": {
+  "title": "Atom labels representing more than one non-hydrogen atom",
+  "source": "https://iupac.qmul.ac.uk/drawing/drawing.html#GR23",
+  "year": 2008,
+  "figures": [],
+  "references": []
+ },
+ "GR-2.3.1": {
+  "title": "General guidelines",
+  "source": "https://iupac.qmul.ac.uk/drawing/drawing.html#GR231",
+  "year": 2008,
+  "figures": [
+   "GRgif/GR231a.png",
+   "GRgif/GR231b.gif",
+   "GRgif/GR231c.gif",
+   "GRgif/GR231d.gif",
+   "GRgif/GR231e.gif",
+   "GRgif/GR231f.gif",
+   "GRgif/GR231g.gif",
+   "GRgif/GR231h.gif",
+   "GRgif/GR231i.gif"
+  ],
+  "references": []
+ },
+ "GR-2.3.2": {
+  "title": "Contracted labels with more than one explicit bond",
+  "source": "https://iupac.qmul.ac.uk/drawing/drawing.html#GR232",
+  "year": 2008,
+  "figures": [
+   "GRgif/GR232a.gif",
+   "GRgif/GR232b.gif",
+   "GRgif/GR232c.gif",
+   "GRgif/GR232d.gif",
+   "GRgif/GR232e.gif",
+   "GRgif/GR232f.gif"
+  ],
+  "references": []
+ },
+ "GR-2.3.3": {
+  "title": "Orientation of symbols within contracted labels",
+  "source": "https://iupac.qmul.ac.uk/drawing/drawing.html#GR233",
+  "year": 2008,
+  "figures": [
+   "GRgif/GR233a.gif",
+   "GRgif/GR233b.gif",
+   "GRgif/GR233c.gif",
+   "GRgif/GR233d.gif",
+   "GRgif/GR233e.gif",
+   "GRgif/GR233f.gif",
+   "GRgif/GR233g.gif",
+   "GRgif/GR233h.gif",
+   "GRgif/GR233i.gif",
+   "GRgif/GR233j.gif",
+   "GRgif/GR233k.gif",
+   "GRgif/GR233l.gif"
+  ],
+  "references": [
+   "GR-2.3.5"
+  ]
+ },
+ "GR-2.3.4": {
+  "title": "Interpretation of contracted labels",
+  "source": "https://iupac.qmul.ac.uk/drawing/drawing.html#GR234",
+  "year": 2008,
+  "figures": [
+   "GRgif/GR234a.gif",
+   "GRgif/GR234b.gif",
+   "GRgif/GR234c.gif",
+   "GRgif/GR234d.gif",
+   "GRgif/GR234e.gif",
+   "GRgif/GR234f.gif",
+   "GRgif/GR234g.gif",
+   "GRgif/GR234h.gif",
+   "GRgif/GR234i.gif",
+   "GRgif/GR234j.gif",
+   "GRgif/GR234k.gif",
+   "GRgif/GR234l.gif",
+   "GRgif/GR234m.gif",
+   "GRgif/GR234n.gif",
+   "GRgif/GR234o.gif",
+   "GRgif/GR234p.gif",
+   "GRgif/GR234q.gif",
+   "GRgif/GR234r.gif",
+   "GRgif/GR234s.gif"
+  ],
+  "references": [
+   "GR-2.3.5"
+  ]
+ },
+ "GR-2.3.5": {
+  "title": "Branching",
+  "source": "https://iupac.qmul.ac.uk/drawing/drawing.html#GR235",
+  "year": 2008,
+  "figures": [
+   "GRgif/GR235a.gif",
+   "GRgif/GR235b.gif",
+   "GRgif/GR235c.gif",
+   "GRgif/GR235d.gif",
+   "GRgif/GR235e.gif",
+   "GRgif/GR235f.gif",
+   "GRgif/GR235g.gif"
+  ],
+  "references": []
+ },
+ "GR-2.3.6": {
+  "title": "Explicit single bonds",
+  "source": "https://iupac.qmul.ac.uk/drawing/drawing.html#GR236",
+  "year": 2008,
+  "figures": [],
+  "references": []
+ },
+ "GR-2.3.7": {
+  "title": "Structural abbreviations",
+  "source": "https://iupac.qmul.ac.uk/drawing/drawing.html#GR237",
+  "year": 2008,
+  "figures": [],
+  "references": []
+ },
+ "GR-2.3.8": {
+  "title": "Ordering of multiple symbols attached to the same atom",
+  "source": "https://iupac.qmul.ac.uk/drawing/drawing.html#GR238",
+  "year": 2008,
+  "figures": [],
+  "references": []
+ },
+ "GR-2.3.9": {
+  "title": "Atom labels without explicit connectivity",
+  "source": "https://iupac.qmul.ac.uk/drawing/drawing.html#GR239",
+  "year": 2008,
+  "figures": [
+   "GRgif/GR239a.gif",
+   "GRgif/GR239b.gif"
+  ],
+  "references": []
+ },
+ "GR-2.4": {
+  "title": "Formulas",
+  "source": "https://iupac.qmul.ac.uk/drawing/drawing.html#GR24",
+  "year": 2008,
+  "figures": [],
+  "references": []
+ },
+ "GR-3": {
+  "title": "ORIENTATION OF STRUCTURES",
+  "source": "https://iupac.qmul.ac.uk/drawing/drawing.html#GR3",
+  "year": 2008,
+  "figures": [
+   "GRgif/GR3a.gif"
+  ],
+  "references": [
+   "GR-0.1"
+  ]
+ },
+ "GR-3.1": {
+  "title": "General guidelines for orientation of structures",
+  "source": "https://iupac.qmul.ac.uk/drawing/drawing.html#GR31",
+  "year": 2008,
+  "figures": [],
+  "references": []
+ },
+ "GR-3.1.1": {
+  "title": "Structures should be oriented horizontally",
+  "source": "https://iupac.qmul.ac.uk/drawing/drawing.html#GR311",
+  "year": 2008,
+  "figures": [
+   "GRgif/GR311a.gif",
+   "GRgif/GR311b.gif",
+   "GRgif/GR311c.gif",
+   "GRgif/GR311d.gif",
+   "GRgif/GR311e.gif",
+   "GRgif/GR311f.gif"
+  ],
+  "references": []
+ },
+ "GR-3.1.2": {
+  "title": "Principal groups should be toward the right",
+  "source": "https://iupac.qmul.ac.uk/drawing/drawing.html#GR312",
+  "year": 2008,
+  "figures": [
+   "GRgif/GR312a.gif",
+   "GRgif/GR312b.gif",
+   "GRgif/GR312c.gif",
+   "GRgif/GR312d.gif",
+   "GRgif/GR312e.gif",
+   "GRgif/GR312f.gif",
+   "GRgif/GR312g.gif"
+  ],
+  "references": []
+ },
+ "GR-3.1.3": {
+  "title": "Rings should be toward the bottom-left",
+  "source": "https://iupac.qmul.ac.uk/drawing/drawing.html#GR313",
+  "year": 2008,
+  "figures": [
+   "GRgif/GR313a.gif",
+   "GRgif/GR313b.gif"
+  ],
+  "references": [
+   "GR-4.2.1"
+  ]
+ },
+ "GR-3.2": {
+  "title": "Orientation of chains",
+  "source": "https://iupac.qmul.ac.uk/drawing/drawing.html#GR32",
+  "year": 2008,
+  "figures": [],
+  "references": [
+   "GR-13"
+  ]
+ },
+ "GR-3.2.1": {
+  "title": "Structures should be oriented horizontally",
+  "source": "https://iupac.qmul.ac.uk/drawing/drawing.html#GR321",
+  "year": 2008,
+  "figures": [
+   "GRgif/GR321a.gif",
+   "GRgif/GR321b.gif",
+   "GRgif/GR321c.gif",
+   "GRgif/GR321d.gif",
+   "GRgif/GR321e.gif",
+   "GRgif/GR321f.gif",
+   "GRgif/GR321g.gif"
+  ],
+  "references": []
+ },
+ "GR-3.2.2": {
+  "title": "Branching double bonds should be upwards",
+  "source": "https://iupac.qmul.ac.uk/drawing/drawing.html#GR322",
+  "year": 2008,
+  "figures": [
+   "GRgif/GR322a.gif",
+   "GRgif/GR322b.gif",
+   "GRgif/GR322c.gif",
+   "GRgif/GR322d.gif"
+  ],
+  "references": []
+ },
+ "GR-3.3": {
+  "title": "Depiction of rings",
+  "source": "https://iupac.qmul.ac.uk/drawing/drawing.html#GR33",
+  "year": 2008,
+  "figures": [],
+  "references": []
+ },
+ "GR-3.3.1": {
+  "title": "Simple rings with eight or fewer ring atoms",
+  "source": "https://iupac.qmul.ac.uk/drawing/drawing.html#GR331",
+  "year": 2008,
+  "figures": [
+   "GRgif/GR331a.gif",
+   "GRgif/GR331b.gif",
+   "GRgif/GR331c.gif",
+   "GRgif/GR331d.gif",
+   "GRgif/GR331e.gif",
+   "GRgif/GR331f.gif",
+   "GRgif/GR331g.gif",
+   "GRgif/GR331h.gif",
+   "GRgif/GR331i.gif",
+   "GRgif/GR331j.gif",
+   "GRgif/GR331k.gif",
+   "GRgif/GR331l.gif"
+  ],
+  "references": []
+ },
+ "GR-3.3.2": {
+  "title": "Simple rings with nine or more ring atoms",
+  "source": "https://iupac.qmul.ac.uk/drawing/drawing.html#GR332",
+  "year": 2008,
+  "figures": [
+   "GRgif/GR332a.gif",
+   "GRgif/GR332b.gif",
+   "GRgif/GR332c.gif",
+   "GRgif/GR332d.gif",
+   "GRgif/GR332e.gif",
+   "GRgif/GR332f.gif",
+   "GRgif/GR332g.gif",
+   "GRgif/GR332h.gif",
+   "GRgif/GR332i.gif",
+   "GRgif/GR332j.gif",
+   "GRgif/GR332k.gif",
+   "GRgif/GR332l.gif",
+   "GRgif/GR332m.gif",
+   "GRgif/GR332n.gif",
+   "GRgif/GR332o.gif",
+   "GRgif/GR332p.gif",
+   "GRgif/GR332q.gif",
+   "GRgif/GR332r.gif",
+   "GRgif/GR332s.gif",
+   "GRgif/GR332t.gif",
+   "GRgif/GR332u.gif",
+   "GRgif/GR332v.gif",
+   "GRgif/GR332w.gif",
+   "GRgif/GR332x.gif",
+   "GRgif/GR332y.gif",
+   "GRgif/GR332z.gif",
+   "GRgif/GR332aa.gif",
+   "GRgif/GR332ab.gif",
+   "GRgif/GR332ac.gif",
+   "GRgif/GR332ad.gif",
+   "GRgif/GR332ae.gif",
+   "GRgif/GR332af.gif",
+   "GRgif/GR332ag.gif",
+   "GRgif/GR332ah.gif",
+   "GRgif/GR332ai.gif",
+   "GRgif/GR332aj.gif",
+   "GRgif/GR332ak.gif",
+   "GRgif/GR332al.gif",
+   "GRgif/GR332am.gif",
+   "GRgif/GR332an.gif",
+   "GRgif/GR332ao.gif",
+   "GRgif/GR332ap.gif",
+   "GRgif/GR332aq.gif",
+   "GRgif/GR332ar.gif",
+   "GRgif/GR332as.gif"
+  ],
+  "references": [
+   "GR-3.3.3"
+  ]
+ },
+ "GR-3.3.3": {
+  "title": "Fused rings",
+  "source": "https://iupac.qmul.ac.uk/drawing/drawing.html#GR333",
+  "year": 2008,
+  "figures": [
+   "GRgif/GR333a.gif",
+   "GRgif/GR333b.gif",
+   "GRgif/GR333c.gif",
+   "GRgif/GR333d.gif",
+   "GRgif/GR333e.gif",
+   "GRgif/GR333f.gif",
+   "GRgif/GR333g.gif",
+   "GRgif/GR333h.gif",
+   "GRgif/GR333i.gif",
+   "GRgif/GR333j.gif",
+   "GRgif/GR333k.gif",
+   "GRgif/GR333l.gif",
+   "GRgif/GR333m.gif",
+   "GRgif/GR333n.gif",
+   "GRgif/GR333o.gif",
+   "GRgif/GR333p.gif",
+   "GRgif/GR333q.gif",
+   "GRgif/GR333r.gif",
+   "GRgif/GR333s.gif",
+   "GRgif/GR333t.gif",
+   "GRgif/GR333u.gif",
+   "GRgif/GR333v.gif",
+   "GRgif/GR333w.gif",
+   "GRgif/GR333x.gif",
+   "GRgif/GR333y.gif",
+   "GRgif/GR333z.gif",
+   "GRgif/GR333aa.gif",
+   "GRgif/GR333ab.gif",
+   "GRgif/GR333ac.gif",
+   "GRgif/GR333ad.gif",
+   "GRgif/GR333ae.gif",
+   "GRgif/GR333af.gif"
+  ],
+  "references": [
+   "GR-3.3.1",
+   "GR-3.3.2"
+  ]
+ },
+ "GR-3.3.4": {
+  "title": "Bridged rings",
+  "source": "https://iupac.qmul.ac.uk/drawing/drawing.html#GR334",
+  "year": 2008,
+  "figures": [
+   "GRgif/GR334a.gif",
+   "GRgif/GR334b.gif",
+   "GRgif/GR334c.gif",
+   "GRgif/GR334d.gif",
+   "GRgif/GR334e.gif",
+   "GRgif/GR334f.gif",
+   "GRgif/GR334g.gif",
+   "GRgif/GR334h.gif",
+   "GRgif/GR334i.gif",
+   "GRgif/GR334j.gif",
+   "GRgif/GR334k.gif",
+   "GRgif/GR334l.gif",
+   "GRgif/GR334m.gif",
+   "GRgif/GR334n.gif",
+   "GRgif/GR334o.gif",
+   "GRgif/GR334p.gif",
+   "GRgif/GR334q.gif",
+   "GRgif/GR334r.gif",
+   "GRgif/GR334s.gif",
+   "GRgif/GR334t.gif",
+   "GRgif/GR334u.gif",
+   "GRgif/GR334v.gif",
+   "GRgif/GR334w.gif",
+   "GRgif/GR334x.gif",
+   "GRgif/GR334y.gif",
+   "GRgif/GR334z.gif",
+   "GRgif/GR334aa.gif",
+   "GRgif/GR334ab.gif",
+   "GRgif/GR334ac.gif",
+   "GRgif/GR334ad.gif",
+   "GRgif/GR334ae.gif",
+   "GRgif/GR334af.gif",
+   "GRgif/GR334ag.gif",
+   "GRgif/GR334ah.gif",
+   "GRgif/GR334ai.gif",
+   "GRgif/GR334aj.gif",
+   "GRgif/GR334ak.gif",
+   "GRgif/GR334al.gif",
+   "GRgif/GR334am.gif",
+   "GRgif/GR334an.gif",
+   "GRgif/GR334ao.gif",
+   "GRgif/GR334ap.gif",
+   "GRgif/GR334aq.gif",
+   "GRgif/GR334ar.gif",
+   "GRgif/GR334as.gif",
+   "GRgif/GR334at.gif",
+   "GRgif/GR334au.gif"
+  ],
+  "references": [
+   "GR-3.3.2",
+   "GR-3.3.3"
+  ]
+ },
+ "GR-3.4": {
+  "title": "Orientation of rings",
+  "source": "https://iupac.qmul.ac.uk/drawing/drawing.html#GR34",
+  "year": 2008,
+  "figures": [],
+  "references": []
+ },
+ "GR-3.4.1": {
+  "title": "Selection of the principal ring system",
+  "source": "https://iupac.qmul.ac.uk/drawing/drawing.html#GR341",
+  "year": 2008,
+  "figures": [
+   "GRgif/GR341a.gif",
+   "GRgif/GR341b.gif",
+   "GRgif/GR341c.gif"
+  ],
+  "references": []
+ },
+ "GR-3.4.2": {
+  "title": "Orientation of principal ring system",
+  "source": "https://iupac.qmul.ac.uk/drawing/drawing.html#GR342",
+  "year": 2008,
+  "figures": [
+   "GRgif/GR342a.gif",
+   "GRgif/GR342b.gif",
+   "GRgif/GR342c.gif",
+   "GRgif/GR342d.gif",
+   "GRgif/GR342e.gif",
+   "GRgif/GR342f.gif",
+   "GRgif/GR342g.gif",
+   "GRgif/GR342h.gif",
+   "GRgif/GR342i.gif",
+   "GRgif/GR342j.gif",
+   "GRgif/GR342k.gif",
+   "GRgif/GR342l.gif",
+   "GRgif/GR342m.gif",
+   "GRgif/GR342n.gif",
+   "GRgif/GR342o.gif",
+   "GRgif/GR342p.gif",
+   "GRgif/GR342q.gif",
+   "GRgif/GR342r.gif",
+   "GRgif/GR342s.gif",
+   "GRgif/GR342t.gif",
+   "GRgif/GR342u.gif",
+   "GRgif/GR342v.gif",
+   "GRgif/GR342w.gif",
+   "GRgif/GR342x.gif",
+   "GRgif/GR342y.gif",
+   "GRgif/GR342z.gif",
+   "GRgif/GR342aa.gif",
+   "GRgif/GR342ab.gif",
+   "GRgif/GR342ac.gif"
+  ],
+  "references": [
+   "GR-3.3.3",
+   "GR-4.2.1"
+  ]
+ },
+ "GR-3.4.3": {
+  "title": "Substituents on ring systems",
+  "source": "https://iupac.qmul.ac.uk/drawing/drawing.html#GR343",
+  "year": 2008,
+  "figures": [
+   "GRgif/GR343a.gif",
+   "GRgif/GR343b.gif",
+   "GRgif/GR343c.gif",
+   "GRgif/GR343d.gif",
+   "GRgif/GR343e.gif",
+   "GRgif/GR343f.gif",
+   "GRgif/GR343g.gif"
+  ],
+  "references": []
+ },
+ "GR-3.5": {
+  "title": "Positioning of double bonds in rings",
+  "source": "https://iupac.qmul.ac.uk/drawing/drawing.html#GR35",
+  "year": 2008,
+  "figures": [],
+  "references": [
+   "GR-1.10.4"
+  ]
+ },
+ "GR-3.5.1": {
+  "title": "Positioning of isolated double bonds",
+  "source": "https://iupac.qmul.ac.uk/drawing/drawing.html#GR351",
+  "year": 2008,
+  "figures": [
+   "GRgif/GR351a.gif",
+   "GRgif/GR351b.gif",
+   "GRgif/GR351c.gif",
+   "GRgif/GR351d.gif"
+  ],
+  "references": []
+ },
+ "GR-3.5.2": {
+  "title": "Alternating double bonds may be in either resonance form",
+  "source": "https://iupac.qmul.ac.uk/drawing/drawing.html#GR352",
+  "year": 2008,
+  "figures": [
+   "GRgif/GR352a.gif",
+   "GRgif/GR352b.gif",
+   "GRgif/GR352c.gif",
+   "GRgif/GR352d.gif"
+  ],
+  "references": []
+ },
+ "GR-3.6": {
+  "title": "Structural classes with standard orientations",
+  "source": "https://iupac.qmul.ac.uk/drawing/drawing.html#GR36",
+  "year": 2008,
+  "figures": [],
+  "references": []
+ },
+ "GR-4": {
+  "title": "POSITIONING OF SUBSTITUENTS",
+  "source": "https://iupac.qmul.ac.uk/drawing/drawing.html#GR4",
+  "year": 2008,
+  "figures": [],
+  "references": []
+ },
+ "GR-4.1": {
+  "title": "Bond angles at chain atoms",
+  "source": "https://iupac.qmul.ac.uk/drawing/drawing.html#GR41",
+  "year": 2008,
+  "figures": [
+   "GRgif/GR411a.gif",
+   "GRgif/GR411b.gif",
+   "GRgif/GR411c.gif",
+   "GRgif/GR411d.gif",
+   "GRgif/GR411e.gif",
+   "GRgif/GR411f.gif",
+   "GRgif/GR411g.gif",
+   "GRgif/GR411h.gif",
+   "GRgif/GR411i.gif",
+   "GRgif/GR411j.gif",
+   "GRgif/GR411k.gif",
+   "GRgif/GR411l.gif",
+   "GRgif/GR411m.gif",
+   "GRgif/GR411n.gif",
+   "GRgif/GR411o.gif",
+   "GRgif/GR411p.gif",
+   "GRgif/GR411q.gif",
+   "GRgif/GR411r.gif",
+   "GRgif/GR411s.gif",
+   "GRgif/GR411t.gif",
+   "GRgif/GR411u.gif",
+   "GRgif/GR411v.gif",
+   "GRgif/GR411w.gif"
+  ],
+  "references": [
+   "GR-13",
+   "GR-2.1.2"
+  ]
+ },
+ "GR-4.1.2": {
+  "title": "Atoms with three bonds drawn",
+  "source": "https://iupac.qmul.ac.uk/drawing/drawing.html#GR412",
+  "year": 2008,
+  "figures": [
+   "GRgif/GR412a.gif",
+   "GRgif/GR412b.gif",
+   "GRgif/GR412c.gif",
+   "GRgif/GR412d.gif",
+   "GRgif/GR412e.gif"
+  ],
+  "references": []
+ },
+ "GR-4.1.3": {
+  "title": "Atoms with four bonds drawn",
+  "source": "https://iupac.qmul.ac.uk/drawing/drawing.html#GR413",
+  "year": 2008,
+  "figures": [
+   "GRgif/GR413a.gif",
+   "GRgif/GR413b.gif",
+   "GRgif/GR413c.gif",
+   "GRgif/GR413d.gif",
+   "GRgif/GR413e.gif",
+   "GRgif/GR413f.gif",
+   "GRgif/GR413g.gif",
+   "GRgif/GR413h.gif",
+   "GRgif/GR413i.gif",
+   "GRgif/GR413j.gif",
+   "GRgif/GR413k.gif",
+   "GRgif/GR413l.gif",
+   "GRgif/GR413m.gif",
+   "GRgif/GR413n.gif",
+   "GRgif/GR413o.gif",
+   "GRgif/GR413p.gif",
+   "GRgif/GR413q.gif",
+   "GRgif/GR413r.gif",
+   "GRgif/GR413s.gif",
+   "GRgif/GR413t.gif",
+   "GRgif/GR413u.gif",
+   "GRgif/GR413v.gif",
+   "GRgif/GR413w.gif",
+   "GRgif/GR413x.gif",
+   "GRgif/GR413y.gif",
+   "GRgif/GR413z.gif",
+   "GRgif/GR413aa.gif",
+   "GRgif/GR413ab.gif",
+   "GRgif/GR413ac.gif",
+   "GRgif/GR413ad.gif",
+   "GRgif/GR413ae.gif",
+   "GRgif/GR413af.gif",
+   "GRgif/GR413ag.gif",
+   "GRgif/GR413ah.gif",
+   "GRgif/GR413ai.gif",
+   "GRgif/GR413aj.gif",
+   "GRgif/GR413ak.gif",
+   "GRgif/GR413al.gif",
+   "GRgif/GR413am.gif",
+   "GRgif/GR413an.gif",
+   "GRgif/GR413ao.gif",
+   "GRgif/GR413ap.gif",
+   "GRgif/GR413aq.gif"
+  ],
+  "references": []
+ },
+ "GR-4.1.4": {
+  "title": "Atoms with more than four bonds drawn",
+  "source": "https://iupac.qmul.ac.uk/drawing/drawing.html#GR414",
+  "year": 2008,
+  "figures": [],
+  "references": []
+ },
+ "GR-4.1.5": {
+  "title": "Branching chains should bend outward",
+  "source": "https://iupac.qmul.ac.uk/drawing/drawing.html#GR415",
+  "year": 2008,
+  "figures": [
+   "GRgif/GR415a.gif",
+   "GRgif/GR415b.gif",
+   "GRgif/GR415c.gif",
+   "GRgif/GR415d.gif",
+   "GRgif/GR415e.gif",
+   "GRgif/GR415f.gif",
+   "GRgif/GR415g.gif",
+   "GRgif/GR415h.gif"
+  ],
+  "references": []
+ },
+ "GR-4.1.6": {
+  "title": "Double bonds in long chains",
+  "source": "https://iupac.qmul.ac.uk/drawing/drawing.html#GR416",
+  "year": 2008,
+  "figures": [
+   "GRgif/GR416a.gif",
+   "GRgif/GR416b.gif",
+   "GRgif/GR416c.gif",
+   "GRgif/GR416d.gif",
+   "GRgif/GR416e.gif",
+   "GRgif/GR416f.gif",
+   "GRgif/GR416g.gif"
+  ],
+  "references": []
+ },
+ "GR-4.2": {
+  "title": "Bond angles from rings to substituents",
+  "source": "https://iupac.qmul.ac.uk/drawing/drawing.html#GR42",
+  "year": 2008,
+  "figures": [],
+  "references": [
+   "GR-4.1"
+  ]
+ },
+ "GR-4.2.1": {
+  "title": "Exterior ring atoms with one substituent drawn",
+  "source": "https://iupac.qmul.ac.uk/drawing/drawing.html#GR421",
+  "year": 2008,
+  "figures": [
+   "GRgif/GR421a.gif",
+   "GRgif/GR421b.gif",
+   "GRgif/GR421c.gif",
+   "GRgif/GR421d.gif",
+   "GRgif/GR421e.gif",
+   "GRgif/GR421f.gif",
+   "GRgif/GR421g.gif",
+   "GRgif/GR421h.gif",
+   "GRgif/GR421i.gif"
+  ],
+  "references": []
+ },
+ "GR-4.2.2": {
+  "title": "Fusion atoms with one substituent drawn",
+  "source": "https://iupac.qmul.ac.uk/drawing/drawing.html#GR422",
+  "year": 2008,
+  "figures": [
+   "GRgif/GR422a.gif",
+   "GRgif/GR422b.gif",
+   "GRgif/GR422c.gif",
+   "GRgif/GR422d.gif",
+   "GRgif/GR422e.gif",
+   "GRgif/GR422f.gif",
+   "GRgif/GR422g.gif",
+   "GRgif/GR422h.gif",
+   "GRgif/GR422i.gif",
+   "GRgif/GR422j.gif",
+   "GRgif/GR422k.gif",
+   "GRgif/GR422l.gif",
+   "GRgif/GR422m.gif",
+   "GRgif/GR422n.gif",
+   "GRgif/GR422o.gif",
+   "GRgif/GR422p.gif",
+   "GRgif/GR422q.gif",
+   "GRgif/GR422r.gif",
+   "GRgif/GR422s.gif",
+   "GRgif/GR422t.gif",
+   "GRgif/GR422u.gif",
+   "GRgif/GR422v.gif",
+   "GRgif/GR422w.gif",
+   "GRgif/GR422x.gif"
+  ],
+  "references": [
+   "GR-4.2.1"
+  ]
+ },
+ "GR-4.2.3": {
+  "title": "Atoms with two substituents drawn",
+  "source": "https://iupac.qmul.ac.uk/drawing/drawing.html#GR423",
+  "year": 2008,
+  "figures": [
+   "GRgif/GR423a.gif",
+   "GRgif/GR423b.gif",
+   "GRgif/GR423c.gif",
+   "GRgif/GR423d.gif",
+   "GRgif/GR423e.gif",
+   "GRgif/GR423f.gif",
+   "GRgif/GR423g.gif",
+   "GRgif/GR423h.gif",
+   "GRgif/GR423i.gif",
+   "GRgif/GR423j.gif",
+   "GRgif/GR423k.gif",
+   "GRgif/GR423l.gif",
+   "GRgif/GR423m.gif",
+   "GRgif/GR423n.gif",
+   "GRgif/GR423o.gif",
+   "GRgif/GR423p.gif",
+   "GRgif/GR423q.gif",
+   "GRgif/GR423r.gif",
+   "GRgif/GR423s.gif",
+   "GRgif/GR423t.gif",
+   "GRgif/GR423u.gif",
+   "GRgif/GR423v.gif",
+   "GRgif/GR423w.gif",
+   "GRgif/GR423x.gif",
+   "GRgif/GR423y.gif",
+   "GRgif/GR423z.gif",
+   "GRgif/GR423aa.gif"
+  ],
+  "references": [
+   "GR-4.3.1"
+  ]
+ },
+ "GR-4.2.4": {
+  "title": "Spiro unions",
+  "source": "https://iupac.qmul.ac.uk/drawing/drawing.html#GR424",
+  "year": 2008,
+  "figures": [
+   "GRgif/GR424a.gif"
+  ],
+  "references": [
+   "GR-4.3.5",
+   "GR-4.3.7"
+  ]
+ },
+ "GR-4.2.5": {
+  "title": "Atoms with more than two substituents drawn",
+  "source": "https://iupac.qmul.ac.uk/drawing/drawing.html#GR425",
+  "year": 2008,
+  "figures": [],
+  "references": []
+ },
+ "GR-4.2.6": {
+  "title": "Rings drawn in perspective",
+  "source": "https://iupac.qmul.ac.uk/drawing/drawing.html#GR426",
+  "year": 2008,
+  "figures": [
+   "GRgif/GR426a.gif",
+   "GRgif/GR426b.gif",
+   "GRgif/GR426c.gif"
+  ],
+  "references": []
+ },
+ "GR-4.2.7": {
+  "title": "Rings with reentrant bond angles",
+  "source": "https://iupac.qmul.ac.uk/drawing/drawing.html#GR427",
+  "year": 2008,
+  "figures": [
+   "GRgif/GR427a.gif",
+   "GRgif/GR427b.gif",
+   "GRgif/GR427c.gif",
+   "GRgif/GR427d.gif",
+   "GRgif/GR427e.gif",
+   "GRgif/GR427f.gif",
+   "GRgif/GR427g.gif",
+   "GRgif/GR427h.gif",
+   "GRgif/GR427i.gif",
+   "GRgif/GR427j.gif",
+   "GRgif/GR427k.gif"
+  ],
+  "references": [
+   "GR-4.2.2"
+  ]
+ },
+ "GR-4.3": {
+  "title": "Avoidance of overlap between substituents",
+  "source": "https://iupac.qmul.ac.uk/drawing/drawing.html#GR43",
+  "year": 2008,
+  "figures": [],
+  "references": [
+   "GR-1.2",
+   "GR-4.2",
+   "GR-4.3.1",
+   "GR-4.3.2"
+  ]
+ },
+ "GR-4.3.1": {
+  "title": "Place a small substituent on the other side of a large substituent",
+  "source": "https://iupac.qmul.ac.uk/drawing/drawing.html#GR431",
+  "year": 2008,
+  "figures": [
+   "GRgif/GR431a.gif",
+   "GRgif/GR431b.gif",
+   "GRgif/GR431c.gif"
+  ],
+  "references": [
+   "GR-4.2.3"
+  ]
+ },
+ "GR-4.3.2": {
+  "title": "Rotate about a chain bond",
+  "source": "https://iupac.qmul.ac.uk/drawing/drawing.html#GR432",
+  "year": 2008,
+  "figures": [
+   "GRgif/GR432a.gif",
+   "GRgif/GR432b.gif",
+   "GRgif/GR432c.gif",
+   "GRgif/GR432d.gif",
+   "GRgif/GR432e.gif",
+   "GRgif/GR432f.gif",
+   "GRgif/GR432g.gif"
+  ],
+  "references": [
+   "GR-4.3.7"
+  ]
+ },
+ "GR-4.3.3": {
+  "title": "Swap neighboring substituents",
+  "source": "https://iupac.qmul.ac.uk/drawing/drawing.html#GR433",
+  "year": 2008,
+  "figures": [
+   "GRgif/GR433a.gif",
+   "GRgif/GR433b.gif",
+   "GRgif/GR433c.gif",
+   "GRgif/GR433d.gif",
+   "GRgif/GR433e.gif",
+   "GRgif/GR433f.gif",
+   "GRgif/GR433g.gif",
+   "GRgif/GR433h.gif",
+   "GRgif/GR433i.gif",
+   "GRgif/GR433j.gif",
+   "GRgif/GR433k.gif",
+   "GRgif/GR433l.gif",
+   "GRgif/GR433m.gif",
+   "GRgif/GR433n.gif",
+   "GRgif/GR433o.gif",
+   "GRgif/GR433p.gif"
+  ],
+  "references": [
+   "GR-4.3.7",
+   "GR-4.3.8"
+  ]
+ },
+ "GR-4.3.4": {
+  "title": "Bend rings at a spiro union",
+  "source": "https://iupac.qmul.ac.uk/drawing/drawing.html#GR434",
+  "year": 2008,
+  "figures": [
+   "GRgif/GR434a.gif",
+   "GRgif/GR434b.gif",
+   "GRgif/GR434c.gif"
+  ],
+  "references": []
+ },
+ "GR-4.3.5": {
+  "title": "Stretch rings at a spiro union",
+  "source": "https://iupac.qmul.ac.uk/drawing/drawing.html#GR435",
+  "year": 2008,
+  "figures": [
+   "GRgif/GR435a.gif",
+   "GRgif/GR435b.gif",
+   "GRgif/GR435c.gif",
+   "GRgif/GR435d.gif"
+  ],
+  "references": []
+ },
+ "GR-4.3.6": {
+  "title": "Change perspective of planar rings",
+  "source": "https://iupac.qmul.ac.uk/drawing/drawing.html#GR436",
+  "year": 2008,
+  "figures": [
+   "GRgif/GR436a.gif",
+   "GRgif/GR436b.gif",
+   "GRgif/GR436c.gif",
+   "GRgif/GR436d.gif",
+   "GRgif/GR436e.gif"
+  ],
+  "references": [
+   "GR-4.3.8"
+  ]
+ },
+ "GR-4.3.7": {
+  "title": "Increase the length of a bond",
+  "source": "https://iupac.qmul.ac.uk/drawing/drawing.html#GR437",
+  "year": 2008,
+  "figures": [
+   "GRgif/GR437a.gif",
+   "GRgif/GR437b.gif",
+   "GRgif/GR437c.gif",
+   "GRgif/GR437d.gif",
+   "GRgif/GR437e.gif",
+   "GRgif/GR437f.gif",
+   "GRgif/GR437g.gif",
+   "GRgif/GR437h.gif",
+   "GRgif/GR437i.gif",
+   "GRgif/GR437j.gif",
+   "GRgif/GR437k.gif",
+   "GRgif/GR437l.gif",
+   "GRgif/GR437m.gif",
+   "GRgif/GR437n.gif",
+   "GRgif/GR437o.gif",
+   "GRgif/GR437p.gif",
+   "GRgif/GR437q.gif",
+   "GRgif/GR437r.gif",
+   "GRgif/GR437s.gif",
+   "GRgif/GR437t.gif",
+   "GRgif/GR437u.gif"
+  ],
+  "references": [
+   "GR-4.3.1",
+   "GR-4.3.8"
+  ]
+ },
+ "GR-4.3.8": {
+  "title": "Change angle at a substituent",
+  "source": "https://iupac.qmul.ac.uk/drawing/drawing.html#GR438",
+  "year": 2008,
+  "figures": [
+   "GRgif/GR438a.gif",
+   "GRgif/GR438b.gif",
+   "GRgif/GR438c.gif",
+   "GRgif/GR438d.gif",
+   "GRgif/GR438e.gif",
+   "GRgif/GR438f.gif",
+   "GRgif/GR438g.gif",
+   "GRgif/GR438h.gif",
+   "GRgif/GR438i.gif",
+   "GRgif/GR438j.gif",
+   "GRgif/GR438k.gif",
+   "GRgif/GR438l.gif",
+   "GRgif/GR438m.gif"
+  ],
+  "references": []
+ },
+ "GR-4.3.9": {
+  "title": "Rotate one substituent about its neighbors",
+  "source": "https://iupac.qmul.ac.uk/drawing/drawing.html#GR439",
+  "year": 2008,
+  "figures": [
+   "GRgif/GR439a.gif",
+   "GRgif/GR439b.gif",
+   "GRgif/GR439c.gif",
+   "GRgif/GR439d.gif",
+   "GRgif/GR439e.gif",
+   "GRgif/GR439f.gif",
+   "GRgif/GR439g.gif",
+   "GRgif/GR439h.gif",
+   "GRgif/GR439i.gif"
+  ],
+  "references": []
+ },
+ "GR-5": {
+  "title": "CHARGES, UNPAIRED ELECTRONS, AND LONE PAIRS",
+  "source": "https://iupac.qmul.ac.uk/drawing/drawing.html#GR5",
+  "year": 2008,
+  "figures": [],
+  "references": [
+   "GR-5.1",
+   "GR-5.2",
+   "GR-5.3",
+   "GR-5.7"
+  ]
+ },
+ "GR-5.1": {
+  "title": "Charges associated with specific atoms",
+  "source": "https://iupac.qmul.ac.uk/drawing/drawing.html#GR51",
+  "year": 2008,
+  "figures": [
+   "GRgif/GR51a.gif",
+   "GRgif/GR51b.gif",
+   "GRgif/GR51c.gif",
+   "GRgif/GR51d.gif",
+   "GRgif/GR51e.gif",
+   "GRgif/GR51f.gif",
+   "GRgif/GR51g.gif",
+   "GRgif/GR51h.gif",
+   "GRgif/GR51i.gif",
+   "GRgif/GR51j.gif",
+   "GRgif/GR51k.gif",
+   "GRgif/GR51l.gif",
+   "GRgif/GR51m.gif",
+   "GRgif/GR51n.gif",
+   "GRgif/GR51o.gif",
+   "GRgif/GR51p.gif",
+   "GRgif/GR51q.gif",
+   "GRgif/GR51r.gif",
+   "GRgif/GR51s.gif",
+   "GRgif/GR51t.gif",
+   "GRgif/GR51u.gif",
+   "GRgif/GR51v.gif",
+   "GRgif/GR51w.gif",
+   "GRgif/GR51x.gif",
+   "GRgif/GR51y.gif",
+   "GRgif/GR51z.gif",
+   "GRgif/GR51aa.gif",
+   "GRgif/GR51ab.gif",
+   "GRgif/GR51ac.gif",
+   "GRgif/GR51ad.gif",
+   "GRgif/GR51ae.gif",
+   "GRgif/GR51af.gif",
+   "GRgif/GR51ag.gif",
+   "GRgif/GR51ah.gif"
+  ],
+  "references": [
+   "GR-2"
+  ]
+ },
+ "GR-5.2": {
+  "title": "Lone pairs",
+  "source": "https://iupac.qmul.ac.uk/drawing/drawing.html#GR52",
+  "year": 2008,
+  "figures": [
+   "GRgif/GR52a.gif",
+   "GRgif/GR52b.gif",
+   "GRgif/GR52c.gif",
+   "GRgif/GR52d.gif",
+   "GRgif/GR52e.gif",
+   "GRgif/GR52f.gif"
+  ],
+  "references": []
+ },
+ "GR-5.3": {
+  "title": "Unpaired electrons associated with specific atoms",
+  "source": "https://iupac.qmul.ac.uk/drawing/drawing.html#GR53",
+  "year": 2008,
+  "figures": [
+   "GRgif/GR53a.gif",
+   "GRgif/GR53b.gif",
+   "GRgif/GR53c.gif",
+   "GRgif/GR53d.gif",
+   "GRgif/GR53e.gif",
+   "GRgif/GR53f.gif",
+   "GRgif/GR53g.gif",
+   "GRgif/GR53h.gif",
+   "GRgif/GR53i.gif",
+   "GRgif/GR53j.gif",
+   "GRgif/GR53k.gif",
+   "GRgif/GR53l.gif",
+   "GRgif/GR53m.gif",
+   "GRgif/GR53n.gif",
+   "GRgif/GR53o.gif"
+  ],
+  "references": [
+   "GR-5.2"
+  ]
+ },
+ "GR-5.4": {
+  "title": "Delocalized charges and unpaired electrons",
+  "source": "https://iupac.qmul.ac.uk/drawing/drawing.html#GR54",
+  "year": 2008,
+  "figures": [
+   "GRgif/GR54a.gif",
+   "GRgif/GR54b.gif",
+   "GRgif/GR54c.gif",
+   "GRgif/GR54d.gif",
+   "GRgif/GR54e.gif"
+  ],
+  "references": [
+   "GR-6"
+  ]
+ },
+ "GR-5.5": {
+  "title": "Radical ions",
+  "source": "https://iupac.qmul.ac.uk/drawing/drawing.html#GR55",
+  "year": 2008,
+  "figures": [
+   "GRgif/GR55a.gif",
+   "GRgif/GR55b.gif",
+   "GRgif/GR55c.gif",
+   "GRgif/GR55d.gif",
+   "GRgif/GR55e.gif"
+  ],
+  "references": []
+ },
+ "GR-5.6": {
+  "title": "Partial charges",
+  "source": "https://iupac.qmul.ac.uk/drawing/drawing.html#GR56",
+  "year": 2008,
+  "figures": [
+   "GRgif/GR56a.gif",
+   "GRgif/GR56b.gif",
+   "GRgif/GR56c.gif",
+   "GRgif/GR56d.gif",
+   "GRgif/GR56e.gif",
+   "GRgif/GR56f.gif",
+   "GRgif/GR56g.gif",
+   "GRgif/GR56h.gif"
+  ],
+  "references": [
+   "GR-11",
+   "GR-5.1"
+  ]
+ },
+ "GR-5.7": {
+  "title": "Polyatomic ions",
+  "source": "https://iupac.qmul.ac.uk/drawing/drawing.html#GR57",
+  "year": 2008,
+  "figures": [
+   "GRgif/GR57a.gif",
+   "GRgif/GR57b.gif",
+   "GRgif/GR57c.gif",
+   "GRgif/GR57d.gif",
+   "GRgif/GR57e.gif",
+   "GRgif/GR57f.gif"
+  ],
+  "references": []
+ },
+ "GR-6": {
+  "title": "AROMATIC RINGS AND OTHER TYPES OF ELECTRON DELOCALIZATION",
+  "source": "https://iupac.qmul.ac.uk/drawing/drawing.html#GR6",
+  "year": 2008,
+  "figures": [
+   "GRgif/GR6a.gif",
+   "GRgif/GR6b.gif"
+  ],
+  "references": []
+ },
+ "GR-6.1": {
+  "title": "Curves should be drawn uniformly",
+  "source": "https://iupac.qmul.ac.uk/drawing/drawing.html#GR61",
+  "year": 2008,
+  "figures": [
+   "GRgif/GR61a.gif",
+   "GRgif/GR61b.gif",
+   "GRgif/GR61c.gif",
+   "GRgif/GR61d.gif",
+   "GRgif/GR61e.gif",
+   "GRgif/GR61f.gif",
+   "GRgif/GR61g.gif"
+  ],
+  "references": []
+ },
+ "GR-6.2": {
+  "title": "Curves should be solid",
+  "source": "https://iupac.qmul.ac.uk/drawing/drawing.html#GR62",
+  "year": 2008,
+  "figures": [
+   "GRgif/GR62a.gif",
+   "GRgif/GR62b.gif",
+   "GRgif/GR62c.gif"
+  ],
+  "references": []
+ },
+ "GR-6.3": {
+  "title": "Curves represent delocalization",
+  "source": "https://iupac.qmul.ac.uk/drawing/drawing.html#GR63",
+  "year": 2008,
+  "figures": [
+   "GRgif/GR63a.gif",
+   "GRgif/GR63b.gif",
+   "GRgif/GR63c.gif",
+   "GRgif/GR63d.gif",
+   "GRgif/GR63e.gif",
+   "GRgif/GR63f.gif",
+   "GRgif/GR63g.gif",
+   "GRgif/GR63h.gif",
+   "GRgif/GR63i.gif",
+   "GRgif/GR63j.gif",
+   "GRgif/GR63k.gif",
+   "GRgif/GR63l.gif",
+   "GRgif/GR63m.gif",
+   "GRgif/GR63n.gif",
+   "GRgif/GR63o.gif",
+   "GRgif/GR63p.gif"
+  ],
+  "references": []
+ },
+ "GR-6.4": {
+  "title": "Curves represent no more than delocalization",
+  "source": "https://iupac.qmul.ac.uk/drawing/drawing.html#GR64",
+  "year": 2008,
+  "figures": [
+   "GRgif/GR64a.gif",
+   "GRgif/GR64b.gif"
+  ],
+  "references": []
+ },
+ "GR-6.5": {
+  "title": "Curves should only be used when delocalization is being represented",
+  "source": "https://iupac.qmul.ac.uk/drawing/drawing.html#GR65",
+  "year": 2008,
+  "figures": [
+   "GRgif/GR65a.gif",
+   "GRgif/GR65b.gif",
+   "GRgif/GR65c.gif",
+   "GRgif/GR65d.gif",
+   "GRgif/GR65e.gif",
+   "GRgif/GR65f.gif",
+   "GRgif/GR65g.gif",
+   "GRgif/GR65h.gif",
+   "GRgif/GR65i.gif"
+  ],
+  "references": [
+   "GR-3.5"
+  ]
+ },
+ "GR-7": {
+  "title": "SALTS AND RELATED FORMS",
+  "source": "https://iupac.qmul.ac.uk/drawing/drawing.html#GR7",
+  "year": 2008,
+  "figures": [],
+  "references": []
+ },
+ "GR-7.1": {
+  "title": "Depiction of ionic bonds",
+  "source": "https://iupac.qmul.ac.uk/drawing/drawing.html#GR71",
+  "year": 2008,
+  "figures": [
+   "GRgif/GR71a.gif",
+   "GRgif/GR71b.gif",
+   "GRgif/GR71c.gif"
+  ],
+  "references": []
+ },
+ "GR-7.2": {
+  "title": "Positioning of components",
+  "source": "https://iupac.qmul.ac.uk/drawing/drawing.html#GR72",
+  "year": 2008,
+  "figures": [
+   "GRgif/GR72a.gif",
+   "GRgif/GR72b.gif",
+   "GRgif/GR72c.gif",
+   "GRgif/GR72d.gif",
+   "GRgif/GR72e.gif",
+   "GRgif/GR72f.gif",
+   "GRgif/GR72g.gif",
+   "GRgif/GR72h.gif",
+   "GRgif/GR72i.gif",
+   "GRgif/GR72j.gif",
+   "GRgif/GR72k.gif",
+   "GRgif/GR72l.gif",
+   "GRgif/GR72m.gif"
+  ],
+  "references": [
+   "GR-3"
+  ]
+ },
+ "GR-7.3": {
+  "title": "Salts drawn in unspecified form",
+  "source": "https://iupac.qmul.ac.uk/drawing/drawing.html#GR73",
+  "year": 2008,
+  "figures": [
+   "GRgif/GR73a.gif",
+   "GRgif/GR73b.gif",
+   "GRgif/GR73c.gif",
+   "GRgif/GR73d.gif",
+   "GRgif/GR73e.gif",
+   "GRgif/GR73f.gif",
+   "GRgif/GR73g.gif",
+   "GRgif/GR73h.gif",
+   "GRgif/GR73i.gif",
+   "GRgif/GR73j.gif",
+   "GRgif/GR73k.gif"
+  ],
+  "references": []
+ },
+ "GR-8": {
+  "title": "DOUBLE BONDS, DATIVE BONDS, AND CHARGE-SEPARATED FORMS",
+  "source": "https://iupac.qmul.ac.uk/drawing/drawing.html#GR8",
+  "year": 2008,
+  "figures": [],
+  "references": []
+ },
+ "GR-8.1": {
+  "title": "Nitrogen compounds",
+  "source": "https://iupac.qmul.ac.uk/drawing/drawing.html#GR81",
+  "year": 2008,
+  "figures": [
+   "GRgif/GR81a.gif",
+   "GRgif/GR81b.gif",
+   "GRgif/GR81c.gif",
+   "GRgif/GR81d.gif",
+   "GRgif/GR81e.gif",
+   "GRgif/GR81f.gif",
+   "GRgif/GR81g.gif",
+   "GRgif/GR81h.gif",
+   "GRgif/GR81i.gif",
+   "GRgif/GR81j.gif",
+   "GRgif/GR81k.gif",
+   "GRgif/GR81l.gif",
+   "GRgif/GR81m.gif",
+   "GRgif/GR81n.gif",
+   "GRgif/GR81o.gif",
+   "GRgif/GR81p.gif",
+   "GRgif/GR81q.gif",
+   "GRgif/GR81r.gif",
+   "GRgif/GR81s.gif",
+   "GRgif/GR81t.gif",
+   "GRgif/GR81u.gif",
+   "GRgif/GR81v.gif",
+   "GRgif/GR81w.gif",
+   "GRgif/GR81x.gif",
+   "GRgif/GR81y.gif",
+   "GRgif/GR81z.gif",
+   "GRgif/GR81aa.gif"
+  ],
+  "references": [
+   "GR-6"
+  ]
+ },
+ "GR-8.2": {
+  "title": "Phosphates and related Group V compounds",
+  "source": "https://iupac.qmul.ac.uk/drawing/drawing.html#GR82",
+  "year": 2008,
+  "figures": [
+   "GRgif/GR82a.gif",
+   "GRgif/GR82b.gif",
+   "GRgif/GR82c.gif",
+   "GRgif/GR82d.gif",
+   "GRgif/GR82e.gif"
+  ],
+  "references": []
+ },
+ "GR-8.3": {
+  "title": "Sulfoxides, sulfones, sulfimides, and related Group VI compounds",
+  "source": "https://iupac.qmul.ac.uk/drawing/drawing.html#GR83",
+  "year": 2008,
+  "figures": [
+   "GRgif/GR83a.gif",
+   "GRgif/GR83b.gif",
+   "GRgif/GR83c.gif",
+   "GRgif/GR83d.gif",
+   "GRgif/GR83e.gif",
+   "GRgif/GR83f.gif",
+   "GRgif/GR83g.gif",
+   "GRgif/GR83h.gif"
+  ],
+  "references": []
+ },
+ "GR-9": {
+  "title": "VARIABLE ATTACHMENT POINTS AND SUBSTITUENTS",
+  "source": "https://iupac.qmul.ac.uk/drawing/drawing.html#GR9",
+  "year": 2008,
+  "figures": [],
+  "references": []
+ },
+ "GR-9.1": {
+  "title": "Small substituents",
+  "source": "https://iupac.qmul.ac.uk/drawing/drawing.html#GR91",
+  "year": 2008,
+  "figures": [
+   "GRgif/GR91a.gif",
+   "GRgif/GR91b.gif",
+   "GRgif/GR91c.gif",
+   "GRgif/GR91d.gif",
+   "GRgif/GR91e.gif",
+   "GRgif/GR91f.gif",
+   "GRgif/GR91g.gif",
+   "GRgif/GR91h.gif",
+   "GRgif/GR91i.gif",
+   "GRgif/GR91j.gif",
+   "GRgif/GR91k.gif",
+   "GRgif/GR91l.gif",
+   "GRgif/GR91m.gif"
+  ],
+  "references": [
+   "GR-11.3"
+  ]
+ },
+ "GR-9.2": {
+  "title": "Predefined substituent classes",
+  "source": "https://iupac.qmul.ac.uk/drawing/drawing.html#GR92",
+  "year": 2008,
+  "figures": [],
+  "references": [
+   "GR-9.1"
+  ]
+ },
+ "GR-9.3": {
+  "title": "Variable chain length and ring size",
+  "source": "https://iupac.qmul.ac.uk/drawing/drawing.html#GR93",
+  "year": 2008,
+  "figures": [
+   "GRgif/GR93a.gif",
+   "GRgif/GR93b.gif",
+   "GRgif/GR93c.gif",
+   "GRgif/GR93d.gif"
+  ],
+  "references": []
+ },
+ "GR-9.4": {
+  "title": "Variable attachment location",
+  "source": "https://iupac.qmul.ac.uk/drawing/drawing.html#GR94",
+  "year": 2008,
+  "figures": [
+   "GRgif/GR94a.gif",
+   "GRgif/GR94b.gif"
+  ],
+  "references": []
+ },
+ "GR-9.5": {
+  "title": "Large substituents",
+  "source": "https://iupac.qmul.ac.uk/drawing/drawing.html#GR95",
+  "year": 2008,
+  "figures": [
+   "GRgif/GR95a.gif",
+   "GRgif/GR95b.gif",
+   "GRgif/GR95c.gif",
+   "GRgif/GR95d.gif",
+   "GRgif/GR95e.gif",
+   "GRgif/GR95f.gif",
+   "GRgif/GR95g.gif",
+   "GRgif/GR95h.gif",
+   "GRgif/GR95i.gif"
+  ],
+  "references": []
+ },
+ "GR-10": {
+  "title": "TAUTOMERS",
+  "source": "https://iupac.qmul.ac.uk/drawing/drawing.html#GR10",
+  "year": 2008,
+  "figures": [
+   "GRgif/GR10a.gif",
+   "GRgif/GR10b.gif",
+   "GRgif/GR10c.gif",
+   "GRgif/GR10d.gif",
+   "GRgif/GR10e.gif",
+   "GRgif/GR10f.gif"
+  ],
+  "references": []
+ },
+ "GR-11": {
+  "title": "ANNOTATIONS",
+  "source": "https://iupac.qmul.ac.uk/drawing/drawing.html#GR11a",
+  "year": 2008,
+  "figures": [],
+  "references": []
+ },
+ "GR-11.1": {
+  "title": "Atom-based annotation",
+  "source": "https://iupac.qmul.ac.uk/drawing/drawing.html#GR111",
+  "year": 2008,
+  "figures": [
+   "GRgif/GR111a.gif",
+   "GRgif/GR111b.gif",
+   "GRgif/GR111c.gif",
+   "GRgif/GR111d.gif",
+   "GRgif/GR111e.gif",
+   "GRgif/GR111f.gif",
+   "GRgif/GR111g.gif",
+   "GRgif/GR111h.gif",
+   "GRgif/GR111i.gif"
+  ],
+  "references": []
+ },
+ "GR-11.1.1": {
+  "title": "Asterisks",
+  "source": "https://iupac.qmul.ac.uk/drawing/drawing.html#GR1111",
+  "year": 2008,
+  "figures": [],
+  "references": []
+ },
+ "GR-11.2": {
+  "title": "Bond-based annotation",
+  "source": "https://iupac.qmul.ac.uk/drawing/drawing.html#GR112",
+  "year": 2008,
+  "figures": [
+   "GRgif/GR112a.gif"
+  ],
+  "references": []
+ },
+ "GR-11.3": {
+  "title": "Structure-based annotation",
+  "source": "https://iupac.qmul.ac.uk/drawing/drawing.html#GR113",
+  "year": 2008,
+  "figures": [
+   "GRgif/GR113a.gif"
+  ],
+  "references": []
+ },
+ "GR-12": {
+  "title": "PSEUDOBONDS",
+  "source": "https://iupac.qmul.ac.uk/drawing/drawing.html#GR12a",
+  "year": 2008,
+  "figures": [],
+  "references": []
+ },
+ "GR-12.1": {
+  "title": "Biological macromolecules",
+  "source": "https://iupac.qmul.ac.uk/drawing/drawing.html#GR121",
+  "year": 2008,
+  "figures": [
+   "GRgif/GR121a.gif",
+   "GRgif/GR121b.gif"
+  ],
+  "references": []
+ },
+ "GR-12.2": {
+  "title": "Coordination polyhedra",
+  "source": "https://iupac.qmul.ac.uk/drawing/drawing.html#GR122",
+  "year": 2008,
+  "figures": [
+   "GRgif/GR122a.gif",
+   "GRgif/GR122b.gif",
+   "GRgif/GR122c.gif"
+  ],
+  "references": []
+ },
+ "GR-12.3": {
+  "title": "Connectors",
+  "source": "https://iupac.qmul.ac.uk/drawing/drawing.html#GR123",
+  "year": 2008,
+  "figures": [
+   "GRgif/GR123a.gif",
+   "GRgif/GR123b.gif",
+   "GRgif/GR123c.gif",
+   "GRgif/GR123d.gif"
+  ],
+  "references": []
+ },
+ "GR-13": {
+  "title": "LINEAR DRAWING STYLE",
+  "source": "https://iupac.qmul.ac.uk/drawing/drawing.html#GR13+",
+  "year": 2008,
+  "figures": [
+   "GRgif/GR13aa.gif"
+  ],
+  "references": [
+   "GR-3.2"
+  ]
+ },
+ "GR-13.1": {
+  "title": "Atoms should be labeled",
+  "source": "https://iupac.qmul.ac.uk/drawing/drawing.html#GR131",
+  "year": 2008,
+  "figures": [
+   "GRgif/GR131a.gif",
+   "GRgif/GR131b.gif"
+  ],
+  "references": []
+ },
+ "GR-13.2": {
+  "title": "Bonds should be sufficiently long",
+  "source": "https://iupac.qmul.ac.uk/drawing/drawing.html#GR132",
+  "year": 2008,
+  "figures": [],
+  "references": []
+ },
+ "GR-13.3": {
+  "title": "Substituents should preferentially be upwards",
+  "source": "https://iupac.qmul.ac.uk/drawing/drawing.html#GR133",
+  "year": 2008,
+  "figures": [
+   "GRgif/GR133a.gif",
+   "GRgif/GR133b.gif"
+  ],
+  "references": []
+ },
+ "GR-13.4": {
+  "title": "Structure drawing styles should be consistent",
+  "source": "https://iupac.qmul.ac.uk/drawing/drawing.html#GR134",
+  "year": 2008,
+  "figures": [
+   "GRgif/GR134a.gif",
+   "GRgif/GR134b.gif"
+  ],
+  "references": []
+ },
+ "GR-13.5": {
+  "title": "Rings are always drawn as rings",
+  "source": "https://iupac.qmul.ac.uk/drawing/drawing.html#GR135",
+  "year": 2008,
+  "figures": [
+   "GRgif/GR135a.gif",
+   "GRgif/GR135b.gif",
+   "GRgif/GR135c.gif"
+  ],
+  "references": []
+ },
+ "ST-0": {
+  "title": "INTRODUCTION",
+  "source": "https://iupac.qmul.ac.uk/drawing/stereo.html#ST0",
+  "year": 2006,
+  "figures": [
+   "STgif/ST0a.gif",
+   "STgif/ST0b.gif"
+  ],
+  "references": []
+ },
+ "ST-0.1": {
+  "title": "Overview",
+  "source": "https://iupac.qmul.ac.uk/drawing/stereo.html#ST01",
+  "year": 2006,
+  "figures": [
+   "STgif/ST02a.gif",
+   "STgif/ST02b.gif",
+   "STgif/ST01a.gif"
+  ],
+  "references": []
+ },
+ "ST-0.2": {
+  "title": "Plain bonds",
+  "source": "https://iupac.qmul.ac.uk/drawing/stereo.html#ST02",
+  "year": 2006,
+  "figures": [
+   "STgif/ST02a.gif",
+   "STgif/ST02b.gif",
+   "STgif/ST02c.gif",
+   "STgif/ST02d.gif",
+   "STgif/ST02e.gif",
+   "STgif/ST02f.gif",
+   "STgif/ST02g.gif",
+   "STgif/ST02h.gif",
+   "STgif/ST02i.gif",
+   "STgif/ST02j.gif",
+   "STgif/ST02k.gif",
+   "STgif/ST02l.gif",
+   "STgif/ST02m.gif",
+   "STgif/ST02n.gif",
+   "STgif/ST02o.gif",
+   "STgif/ST02p.gif",
+   "STgif/ST02q.gif",
+   "STgif/ST02r.gif",
+   "STgif/ST02s.gif",
+   "STgif/ST02t.gif",
+   "STgif/ST02u.gif",
+   "STgif/ST02v.gif",
+   "STgif/ST02w.gif",
+   "STgif/ST02x.gif",
+   "STgif/ST02y.gif",
+   "STgif/ST02z.gif"
+  ],
+  "references": [
+   "ST-0.5",
+   "ST-1.3"
+  ]
+ },
+ "ST-0.3": {
+  "title": "Hashes, dashes, and wedges",
+  "source": "https://iupac.qmul.ac.uk/drawing/stereo.html#ST03",
+  "year": 2006,
+  "figures": [
+   "STgif/ST02a.gif",
+   "STgif/ST02c.gif",
+   "STgif/ST02d.gif",
+   "STgif/ST02b.gif",
+   "STgif/ST03a.gif",
+   "STgif/ST03b.gif",
+   "STgif/ST03c.gif",
+   "STgif/ST03d.gif",
+   "STgif/ST03e.gif",
+   "STgif/ST03f.gif",
+   "STgif/ST03g.gif",
+   "STgif/ST03h.gif",
+   "STgif/ST03i.gif",
+   "STgif/ST03j.gif",
+   "STgif/ST03k.gif",
+   "STgif/ST03l.gif"
+  ],
+  "references": [
+   "ST-0.5",
+   "ST-0.8",
+   "ST-1.7",
+   "ST-1.9",
+   "ST-6"
+  ]
+ },
+ "ST-0.4": {
+  "title": "Wavy bonds",
+  "source": "https://iupac.qmul.ac.uk/drawing/stereo.html#ST04",
+  "year": 2006,
+  "figures": [
+   "STgif/ST04a.gif",
+   "STgif/ST04b.gif",
+   "STgif/ST04c.gif",
+   "STgif/ST04d.gif",
+   "STgif/ST04e.gif",
+   "STgif/ST04f.gif",
+   "STgif/ST04g.gif"
+  ],
+  "references": [
+   "ST-3",
+   "ST-4.4",
+   "ST-6"
+  ]
+ },
+ "ST-0.5": {
+  "title": "Stereobonds between stereocenters",
+  "source": "https://iupac.qmul.ac.uk/drawing/stereo.html#ST05",
+  "year": 2006,
+  "figures": [
+   "STgif/ST05a.gif",
+   "STgif/ST05b.gif",
+   "STgif/ST05c.gif",
+   "STgif/ST05d.gif",
+   "STgif/ST05e.gif",
+   "STgif/ST05f.gif",
+   "STgif/ST05g.gif",
+   "STgif/ST05h.gif",
+   "STgif/ST05i.gif",
+   "STgif/ST05j.gif",
+   "STgif/ST05k.gif",
+   "STgif/ST05l.gif"
+  ],
+  "references": [
+   "ST-0.3"
+  ]
+ },
+ "ST-0.6": {
+  "title": "Asterisks",
+  "source": "https://iupac.qmul.ac.uk/drawing/stereo.html#ST06",
+  "year": 2006,
+  "figures": [],
+  "references": []
+ },
+ "ST-0.7": {
+  "title": "CIP stereodescriptors",
+  "source": "https://iupac.qmul.ac.uk/drawing/stereo.html#ST07",
+  "year": 2006,
+  "figures": [
+   "STgif/ST07a.gif",
+   "STgif/ST07b.gif",
+   "STgif/ST07c.gif",
+   "STgif/ST07d.gif"
+  ],
+  "references": []
+ },
+ "ST-0.8": {
+  "title": "Mixtures of diastereoisomers",
+  "source": "https://iupac.qmul.ac.uk/drawing/stereo.html#ST08",
+  "year": 2006,
+  "figures": [],
+  "references": [
+   "ST-6.3"
+  ]
+ },
+ "ST-1": {
+  "title": "TETRAHEDRAL CONFIGURATIONS",
+  "source": "https://iupac.qmul.ac.uk/drawing/stereo.html#ST1",
+  "year": 2006,
+  "figures": [],
+  "references": []
+ },
+ "ST-1.1": {
+  "title": "Tetrahedral configurations depicted with four explicit bonds",
+  "source": "https://iupac.qmul.ac.uk/drawing/stereo.html#ST11",
+  "year": 2006,
+  "figures": [],
+  "references": [
+   "ST-1.1.1",
+   "ST-1.1.20",
+   "ST-1.2"
+  ]
+ },
+ "ST-1.1.1": {
+  "title": "Depiction case 1",
+  "source": "https://iupac.qmul.ac.uk/drawing/stereo.html#ST111",
+  "year": 2006,
+  "figures": [
+   "STgif/ST111a.gif",
+   "STgif/ST111b.gif",
+   "STgif/ST111c.gif",
+   "STgif/ST111d.gif"
+  ],
+  "references": []
+ },
+ "ST-1.1.2": {
+  "title": "Depiction case 2",
+  "source": "https://iupac.qmul.ac.uk/drawing/stereo.html#ST112",
+  "year": 2006,
+  "figures": [
+   "STgif/ST112a.gif",
+   "STgif/ST112b.gif",
+   "STgif/ST112c.gif",
+   "STgif/ST112d.gif",
+   "STgif/ST112e.gif",
+   "STgif/ST112f.gif",
+   "STgif/ST112g.gif",
+   "STgif/ST112h.gif",
+   "STgif/ST112i.gif",
+   "STgif/ST112j.gif"
+  ],
+  "references": [
+   "ST-1.1",
+   "ST-1.1.1"
+  ]
+ },
+ "ST-1.1.3": {
+  "title": "Depiction case 3",
+  "source": "https://iupac.qmul.ac.uk/drawing/stereo.html#ST113",
+  "year": 2006,
+  "figures": [
+   "STgif/ST113a.gif",
+   "STgif/ST113b.gif",
+   "STgif/ST113c.gif"
+  ],
+  "references": []
+ },
+ "ST-1.1.4": {
+  "title": "Depiction case 4",
+  "source": "https://iupac.qmul.ac.uk/drawing/stereo.html#ST114",
+  "year": 2006,
+  "figures": [
+   "STgif/ST114a.gif",
+   "STgif/ST114b.gif",
+   "STgif/ST114c.gif",
+   "STgif/ST114d.gif",
+   "STgif/ST114e.gif",
+   "STgif/ST114f.gif",
+   "STgif/ST114g.gif",
+   "STgif/ST114h.gif",
+   "STgif/ST114i.gif",
+   "STgif/ST114j.gif",
+   "STgif/ST114k.gif",
+   "STgif/ST114l.gif",
+   "STgif/ST114m.gif"
+  ],
+  "references": [
+   "ST-1.1.2",
+   "ST-3"
+  ]
+ },
+ "ST-1.1.5": {
+  "title": "Depiction case 5",
+  "source": "https://iupac.qmul.ac.uk/drawing/stereo.html#ST115",
+  "year": 2006,
+  "figures": [
+   "STgif/ST115a.gif",
+   "STgif/ST115b.gif",
+   "STgif/ST115c.gif",
+   "STgif/ST115d.gif"
+  ],
+  "references": []
+ },
+ "ST-1.1.6": {
+  "title": "Depiction case 6",
+  "source": "https://iupac.qmul.ac.uk/drawing/stereo.html#ST116",
+  "year": 2006,
+  "figures": [
+   "STgif/ST116a.gif",
+   "STgif/ST116b.gif",
+   "STgif/ST116c.gif"
+  ],
+  "references": []
+ },
+ "ST-1.1.7": {
+  "title": "Depiction case 7",
+  "source": "https://iupac.qmul.ac.uk/drawing/stereo.html#ST117",
+  "year": 2006,
+  "figures": [
+   "STgif/ST117a.gif",
+   "STgif/ST117b.gif"
+  ],
+  "references": []
+ },
+ "ST-1.1.8": {
+  "title": "Depiction case 8",
+  "source": "https://iupac.qmul.ac.uk/drawing/stereo.html#ST118",
+  "year": 2006,
+  "figures": [
+   "STgif/ST118a.gif",
+   "STgif/ST118b.gif"
+  ],
+  "references": []
+ },
+ "ST-1.1.9": {
+  "title": "Depiction case 9",
+  "source": "https://iupac.qmul.ac.uk/drawing/stereo.html#ST119",
+  "year": 2006,
+  "figures": [
+   "STgif/ST119a.gif",
+   "STgif/ST119b.gif",
+   "STgif/ST119c.gif",
+   "STgif/ST119d.gif",
+   "STgif/ST119e.gif",
+   "STgif/ST119f.gif",
+   "STgif/ST119g.gif",
+   "STgif/ST119h.gif"
+  ],
+  "references": []
+ },
+ "ST-1.1.10": {
+  "title": "Depiction case 10",
+  "source": "https://iupac.qmul.ac.uk/drawing/stereo.html#ST1110",
+  "year": 2006,
+  "figures": [
+   "STgif/ST1110a.gif",
+   "STgif/ST1110b.gif",
+   "STgif/ST1110c.gif",
+   "STgif/ST1110d.gif",
+   "STgif/ST1110e.gif",
+   "STgif/ST1110f.gif",
+   "STgif/ST1110g.gif",
+   "STgif/ST1110h.gif"
+  ],
+  "references": [
+   "ST-1.3.3"
+  ]
+ },
+ "ST-1.1.11": {
+  "title": "Depiction case 11",
+  "source": "https://iupac.qmul.ac.uk/drawing/stereo.html#ST1111",
+  "year": 2006,
+  "figures": [
+   "STgif/ST1111a.gif",
+   "STgif/ST1111b.gif",
+   "STgif/ST1111c.gif",
+   "STgif/ST1111d.gif"
+  ],
+  "references": []
+ },
+ "ST-1.1.12": {
+  "title": "Depiction case 12",
+  "source": "https://iupac.qmul.ac.uk/drawing/stereo.html#ST1112",
+  "year": 2006,
+  "figures": [
+   "STgif/ST1112a.gif",
+   "STgif/ST1112b.gif",
+   "STgif/ST1112c.gif",
+   "STgif/ST1112d.gif",
+   "STgif/ST1112e.gif",
+   "STgif/ST1112f.gif",
+   "STgif/ST1112g.gif",
+   "STgif/ST1112h.gif",
+   "STgif/ST1112i.gif",
+   "STgif/ST1112j.gif"
+  ],
+  "references": [
+   "ST-2.6",
+   "ST-2.7",
+   "ST-2.8"
+  ]
+ },
+ "ST-1.1.13": {
+  "title": "Depiction case 13",
+  "source": "https://iupac.qmul.ac.uk/drawing/stereo.html#ST1113",
+  "year": 2006,
+  "figures": [
+   "STgif/ST1113a.gif",
+   "STgif/ST1113b.gif"
+  ],
+  "references": [
+   "ST-2.8"
+  ]
+ },
+ "ST-1.1.14": {
+  "title": "Depiction case 14",
+  "source": "https://iupac.qmul.ac.uk/drawing/stereo.html#ST1114",
+  "year": 2006,
+  "figures": [
+   "STgif/ST1114a.gif",
+   "STgif/ST1114b.gif"
+  ],
+  "references": [
+   "ST-2.10"
+  ]
+ },
+ "ST-1.1.15": {
+  "title": "Depiction case 15",
+  "source": "https://iupac.qmul.ac.uk/drawing/stereo.html#ST1115",
+  "year": 2006,
+  "figures": [
+   "STgif/ST1115a.gif"
+  ],
+  "references": [
+   "ST-2.6"
+  ]
+ },
+ "ST-1.1.16": {
+  "title": "Depiction case 16",
+  "source": "https://iupac.qmul.ac.uk/drawing/stereo.html#ST1116",
+  "year": 2006,
+  "figures": [
+   "STgif/ST1116a.gif",
+   "STgif/ST1116b.gif",
+   "STgif/ST1116c.gif",
+   "STgif/ST1116d.gif"
+  ],
+  "references": [
+   "ST-2.6",
+   "ST-2.8"
+  ]
+ },
+ "ST-1.1.17": {
+  "title": "Depiction case 17",
+  "source": "https://iupac.qmul.ac.uk/drawing/stereo.html#ST1117",
+  "year": 2006,
+  "figures": [
+   "STgif/ST1117a.gif"
+  ],
+  "references": [
+   "ST-2.6"
+  ]
+ },
+ "ST-1.1.18": {
+  "title": "Depiction case 18",
+  "source": "https://iupac.qmul.ac.uk/drawing/stereo.html#ST1118",
+  "year": 2006,
+  "figures": [
+   "STgif/ST1118a.gif",
+   "STgif/ST1118b.gif"
+  ],
+  "references": [
+   "ST-2.7"
+  ]
+ },
+ "ST-1.1.19": {
+  "title": "Depiction case 19",
+  "source": "https://iupac.qmul.ac.uk/drawing/stereo.html#ST1119",
+  "year": 2006,
+  "figures": [
+   "STgif/ST1119a.gif",
+   "STgif/ST1119b.gif"
+  ],
+  "references": [
+   "ST-2.7"
+  ]
+ },
+ "ST-1.1.20": {
+  "title": "Depiction case 20",
+  "source": "https://iupac.qmul.ac.uk/drawing/stereo.html#ST1120",
+  "year": 2006,
+  "figures": [
+   "STgif/ST1120a.gif",
+   "STgif/ST1120b.gif",
+   "STgif/ST1120c.gif",
+   "STgif/ST1120d.gif",
+   "STgif/ST1120e.gif",
+   "STgif/ST1120f.gif"
+  ],
+  "references": [
+   "ST-2.7"
+  ]
+ },
+ "ST-1.2": {
+  "title": "Tetrahedral configurations depicted with three explicit bonds",
+  "source": "https://iupac.qmul.ac.uk/drawing/stereo.html#ST12",
+  "year": 2006,
+  "figures": [
+   "STgif/ST12a.gif",
+   "STgif/ST12b.gif",
+   "STgif/ST12c.gif"
+  ],
+  "references": [
+   "ST-0.5",
+   "ST-1.2.1",
+   "ST-1.2.12",
+   "ST-2.5"
+  ]
+ },
+ "ST-1.2.1": {
+  "title": "Depiction case 1",
+  "source": "https://iupac.qmul.ac.uk/drawing/stereo.html#ST121",
+  "year": 2006,
+  "figures": [
+   "STgif/ST121a.gif",
+   "STgif/ST121b.gif",
+   "STgif/ST121c.gif",
+   "STgif/ST121d.gif",
+   "STgif/ST121e.gif"
+  ],
+  "references": [
+   "ST-1.1"
+  ]
+ },
+ "ST-1.2.2": {
+  "title": "Depiction case 2",
+  "source": "https://iupac.qmul.ac.uk/drawing/stereo.html#ST122",
+  "year": 2006,
+  "figures": [
+   "STgif/ST122a.gif",
+   "STgif/ST122b.gif",
+   "STgif/ST122c.gif"
+  ],
+  "references": []
+ },
+ "ST-1.2.3": {
+  "title": "Depiction case 3",
+  "source": "https://iupac.qmul.ac.uk/drawing/stereo.html#ST123",
+  "year": 2006,
+  "figures": [
+   "STgif/ST123a.gif",
+   "STgif/ST123b.gif",
+   "STgif/ST123c.gif",
+   "STgif/ST123d.gif",
+   "STgif/ST123e.gif",
+   "STgif/ST123f.gif",
+   "STgif/ST123g.gif",
+   "STgif/ST123h.gif"
+  ],
+  "references": [
+   "ST-1.4",
+   "ST-3"
+  ]
+ },
+ "ST-1.2.4": {
+  "title": "Depiction case 4",
+  "source": "https://iupac.qmul.ac.uk/drawing/stereo.html#ST124",
+  "year": 2006,
+  "figures": [
+   "STgif/ST124a.gif",
+   "STgif/ST124b.gif",
+   "STgif/ST124c.gif",
+   "STgif/ST124d.gif",
+   "STgif/ST124e.gif",
+   "STgif/ST124f.gif",
+   "STgif/ST124g.gif",
+   "STgif/ST124h.gif"
+  ],
+  "references": [
+   "ST-3"
+  ]
+ },
+ "ST-1.2.5": {
+  "title": "Depiction case 5",
+  "source": "https://iupac.qmul.ac.uk/drawing/stereo.html#ST125",
+  "year": 2006,
+  "figures": [
+   "STgif/ST125a.gif",
+   "STgif/ST125b.gif",
+   "STgif/ST125c.gif",
+   "STgif/ST125d.gif",
+   "STgif/ST125e.gif",
+   "STgif/ST125f.gif"
+  ],
+  "references": [
+   "ST-1.2.3"
+  ]
+ },
+ "ST-1.2.6": {
+  "title": "Depiction case 6",
+  "source": "https://iupac.qmul.ac.uk/drawing/stereo.html#ST126",
+  "year": 2006,
+  "figures": [
+   "STgif/ST126a.gif",
+   "STgif/ST126b.gif"
+  ],
+  "references": []
+ },
+ "ST-1.2.7": {
+  "title": "Depiction case 7",
+  "source": "https://iupac.qmul.ac.uk/drawing/stereo.html#ST127",
+  "year": 2006,
+  "figures": [
+   "STgif/ST127a.gif",
+   "STgif/ST127b.gif"
+  ],
+  "references": []
+ },
+ "ST-1.2.8": {
+  "title": "Depiction case 8",
+  "source": "https://iupac.qmul.ac.uk/drawing/stereo.html#ST128",
+  "year": 2006,
+  "figures": [
+   "STgif/ST128a.gif",
+   "STgif/ST128b.gif"
+  ],
+  "references": []
+ },
+ "ST-1.2.9": {
+  "title": "Depiction case 9",
+  "source": "https://iupac.qmul.ac.uk/drawing/stereo.html#ST129",
+  "year": 2006,
+  "figures": [
+   "STgif/ST129a.gif",
+   "STgif/ST129b.gif"
+  ],
+  "references": []
+ },
+ "ST-1.2.10": {
+  "title": "Depiction case 10",
+  "source": "https://iupac.qmul.ac.uk/drawing/stereo.html#ST1210",
+  "year": 2006,
+  "figures": [
+   "STgif/ST1210a.gif",
+   "STgif/ST1210b.gif"
+  ],
+  "references": []
+ },
+ "ST-1.2.11": {
+  "title": "Depiction case 11",
+  "source": "https://iupac.qmul.ac.uk/drawing/stereo.html#ST1211",
+  "year": 2006,
+  "figures": [
+   "STgif/ST1211a.gif",
+   "STgif/ST1211b.gif"
+  ],
+  "references": []
+ },
+ "ST-1.2.12": {
+  "title": "Depiction case 12",
+  "source": "https://iupac.qmul.ac.uk/drawing/stereo.html#ST1212",
+  "year": 2006,
+  "figures": [
+   "STgif/ST1212a.gif",
+   "STgif/ST1212b.gif"
+  ],
+  "references": []
+ },
+ "ST-1.3": {
+  "title": "Stereogenic centers in rings",
+  "source": "https://iupac.qmul.ac.uk/drawing/stereo.html#ST13",
+  "year": 2006,
+  "figures": [],
+  "references": []
+ },
+ "ST-1.3.1": {
+  "title": "Stereogenic centers with two bonds in a ring",
+  "source": "https://iupac.qmul.ac.uk/drawing/stereo.html#ST131",
+  "year": 2006,
+  "figures": [
+   "STgif/ST131a.gif",
+   "STgif/ST131b.gif",
+   "STgif/ST131c.gif"
+  ],
+  "references": []
+ },
+ "ST-1.3.2": {
+  "title": "Stereogenic centers at ring fusion atoms",
+  "source": "https://iupac.qmul.ac.uk/drawing/stereo.html#ST132",
+  "year": 2006,
+  "figures": [
+   "STgif/ST132a.gif"
+  ],
+  "references": []
+ },
+ "ST-1.3.3": {
+  "title": "Stereogenic centers at bridgehead atoms",
+  "source": "https://iupac.qmul.ac.uk/drawing/stereo.html#ST133",
+  "year": 2006,
+  "figures": [
+   "STgif/ST133a.gif",
+   "STgif/ST133b.gif",
+   "STgif/ST133c.gif",
+   "STgif/ST133d.gif",
+   "STgif/ST133e.gif",
+   "STgif/ST133f.gif",
+   "STgif/ST133g.gif"
+  ],
+  "references": []
+ },
+ "ST-1.3.4": {
+  "title": "Stereogenic centers at spiro fusion atoms",
+  "source": "https://iupac.qmul.ac.uk/drawing/stereo.html#ST134",
+  "year": 2006,
+  "figures": [
+   "STgif/ST134a.gif",
+   "STgif/ST134b.gif",
+   "STgif/ST134c.gif",
+   "STgif/ST134d.gif",
+   "STgif/ST134e.gif",
+   "STgif/ST134f.gif",
+   "STgif/ST134g.gif",
+   "STgif/ST134h.gif"
+  ],
+  "references": []
+ },
+ "ST-1.4": {
+  "title": "Tetrahedral centers at re-entrant atoms",
+  "source": "https://iupac.qmul.ac.uk/drawing/stereo.html#ST14",
+  "year": 2006,
+  "figures": [
+   "STgif/ST14a.gif",
+   "STgif/ST14b.gif",
+   "STgif/ST14c.gif",
+   "STgif/ST14d.gif",
+   "STgif/ST14e.gif",
+   "STgif/ST14f.gif",
+   "STgif/ST14g.gif",
+   "STgif/ST14h.gif",
+   "STgif/ST14i.gif",
+   "STgif/ST14j.gif",
+   "STgif/ST14k.gif"
+  ],
+  "references": [
+   "ST-1.2.3"
+  ]
+ },
+ "ST-1.5": {
+  "title": "Tetrahedral stereocenters including higher-order bonds",
+  "source": "https://iupac.qmul.ac.uk/drawing/stereo.html#ST15",
+  "year": 2006,
+  "figures": [
+   "STgif/ST15a.gif",
+   "STgif/ST15b.gif",
+   "STgif/ST15c.gif"
+  ],
+  "references": [
+   "ST-2.5"
+  ]
+ },
+ "ST-1.6": {
+  "title": "Systems with an even number of consecutive double bonds",
+  "source": "https://iupac.qmul.ac.uk/drawing/stereo.html#ST16",
+  "year": 2006,
+  "figures": [
+   "STgif/ST16a.gif",
+   "STgif/ST16b.gif",
+   "STgif/ST16c.gif",
+   "STgif/ST16d.gif",
+   "STgif/ST16e.gif",
+   "STgif/ST16f.gif",
+   "STgif/ST16g.gif",
+   "STgif/ST16h.gif",
+   "STgif/ST16i.gif",
+   "STgif/ST16j.gif",
+   "STgif/ST16k.gif",
+   "STgif/ST16l.gif",
+   "STgif/ST16m.gif",
+   "STgif/ST16n.gif",
+   "STgif/ST16o.gif",
+   "STgif/ST16p.gif"
+  ],
+  "references": [
+   "ST-1.1",
+   "ST-1.2"
+  ]
+ },
+ "ST-1.7": {
+  "title": "Hindered biaryls",
+  "source": "https://iupac.qmul.ac.uk/drawing/stereo.html#ST17",
+  "year": 2006,
+  "figures": [
+   "STgif/ST17a.gif",
+   "STgif/ST17b.gif",
+   "STgif/ST17c.gif",
+   "STgif/ST17d.gif",
+   "STgif/ST17e.gif",
+   "STgif/ST17f.gif",
+   "STgif/ST17g.gif",
+   "STgif/ST17h.gif",
+   "STgif/ST17i.gif",
+   "STgif/ST17j.gif",
+   "STgif/ST17k.gif",
+   "STgif/ST17l.gif",
+   "STgif/ST17m.gif",
+   "STgif/ST17n.gif"
+  ],
+  "references": []
+ },
+ "ST-1.8": {
+  "title": "Fischer projections",
+  "source": "https://iupac.qmul.ac.uk/drawing/stereo.html#ST18",
+  "year": 2006,
+  "figures": [
+   "STgif/ST18a.gif",
+   "STgif/ST18b.gif",
+   "STgif/ST18c.gif",
+   "STgif/ST18d.gif",
+   "STgif/ST18e.gif",
+   "STgif/ST18f.gif",
+   "STgif/ST18g.gif",
+   "STgif/ST18h.gif",
+   "STgif/ST18i.gif"
+  ],
+  "references": []
+ },
+ "ST-1.9": {
+  "title": "Haworth projections",
+  "source": "https://iupac.qmul.ac.uk/drawing/stereo.html#ST19",
+  "year": 2006,
+  "figures": [
+   "STgif/ST19a.gif",
+   "STgif/ST19b.gif",
+   "STgif/ST19c.gif",
+   "STgif/ST19d.gif",
+   "STgif/ST19e.gif",
+   "STgif/ST19f.gif",
+   "STgif/ST19g.gif",
+   "STgif/ST19h.gif",
+   "STgif/ST19i.gif"
+  ],
+  "references": [
+   "ST-1.10",
+   "ST-3.3"
+  ]
+ },
+ "ST-1.10": {
+  "title": "Mills depictions",
+  "source": "https://iupac.qmul.ac.uk/drawing/stereo.html#ST110",
+  "year": 2006,
+  "figures": [
+   "STgif/ST110a.gif",
+   "STgif/ST110b.gif"
+  ],
+  "references": []
+ },
+ "ST-1.11": {
+  "title": "H-Dot/H-Dash/H-Circle",
+  "source": "https://iupac.qmul.ac.uk/drawing/stereo.html#ST111a",
+  "year": 2006,
+  "figures": [
+   "STgif/ST111aa.gif",
+   "STgif/ST111ab.gif",
+   "STgif/ST111ac.gif",
+   "STgif/ST111ad.gif",
+   "STgif/ST111ae.gif",
+   "STgif/ST111af.gif",
+   "STgif/ST111ag.gif",
+   "STgif/ST111ah.gif"
+  ],
+  "references": []
+ },
+ "ST-2": {
+  "title": "CONFIGURATIONS AT NON-TETRAHEDRAL ATOMS",
+  "source": "https://iupac.qmul.ac.uk/drawing/stereo.html#ST2",
+  "year": 2006,
+  "figures": [],
+  "references": [
+   "ST-3"
+  ]
+ },
+ "ST-2.1": {
+  "title": "Linear",
+  "source": "https://iupac.qmul.ac.uk/drawing/stereo.html#ST21",
+  "year": 2006,
+  "figures": [
+   "STgif/ST21a.gif",
+   "STgif/ST21b.gif",
+   "STgif/ST21c.gif",
+   "STgif/ST21d.gif",
+   "STgif/ST21e.gif",
+   "STgif/ST21f.gif",
+   "STgif/ST21g.gif",
+   "STgif/ST21h.gif",
+   "STgif/ST21i.gif"
+  ],
+  "references": []
+ },
+ "ST-2.2": {
+  "title": "Angular",
+  "source": "https://iupac.qmul.ac.uk/drawing/stereo.html#ST22",
+  "year": 2006,
+  "figures": [
+   "STgif/ST22a.gif",
+   "STgif/ST22b.gif",
+   "STgif/ST22c.gif",
+   "STgif/ST22d.gif",
+   "STgif/ST22e.gif",
+   "STgif/ST22f.gif",
+   "STgif/ST22g.gif",
+   "STgif/ST22h.gif",
+   "STgif/ST22i.gif"
+  ],
+  "references": []
+ },
+ "ST-2.3": {
+  "title": "T-shaped",
+  "source": "https://iupac.qmul.ac.uk/drawing/stereo.html#ST23",
+  "year": 2006,
+  "figures": [
+   "STgif/ST23a.gif",
+   "STgif/ST23b.gif",
+   "STgif/ST23c.gif",
+   "STgif/ST23d.gif",
+   "STgif/ST23e.gif",
+   "STgif/ST23f.gif",
+   "STgif/ST23g.gif",
+   "STgif/ST23h.gif",
+   "STgif/ST23i.gif"
+  ],
+  "references": []
+ },
+ "ST-2.4": {
+  "title": "Trigonal planar",
+  "source": "https://iupac.qmul.ac.uk/drawing/stereo.html#ST24",
+  "year": 2006,
+  "figures": [
+   "STgif/ST24a.gif",
+   "STgif/ST24b.gif",
+   "STgif/ST24c.gif",
+   "STgif/ST24d.gif",
+   "STgif/ST24e.gif",
+   "STgif/ST24f.gif",
+   "STgif/ST24g.gif",
+   "STgif/ST24h.gif",
+   "STgif/ST24i.gif",
+   "STgif/ST24j.gif",
+   "STgif/ST24k.gif",
+   "STgif/ST24l.gif",
+   "STgif/ST24m.gif"
+  ],
+  "references": []
+ },
+ "ST-2.5": {
+  "title": "Trigonal pyramidal",
+  "source": "https://iupac.qmul.ac.uk/drawing/stereo.html#ST25",
+  "year": 2006,
+  "figures": [
+   "STgif/ST25a.gif",
+   "STgif/ST25b.gif",
+   "STgif/ST25c.gif",
+   "STgif/ST25d.gif",
+   "STgif/ST25e.gif",
+   "STgif/ST25f.gif",
+   "STgif/ST25g.gif",
+   "STgif/ST25h.gif",
+   "STgif/ST25i.gif",
+   "STgif/ST25j.gif",
+   "STgif/ST25k.gif",
+   "STgif/ST25l.gif",
+   "STgif/ST25m.gif",
+   "STgif/ST25n.gif",
+   "STgif/ST25o.gif",
+   "STgif/ST25p.gif",
+   "STgif/ST25q.gif",
+   "STgif/ST25r.gif",
+   "STgif/ST25s.gif",
+   "STgif/ST25t.gif",
+   "STgif/ST25u.gif",
+   "STgif/ST25v.gif"
+  ],
+  "references": []
+ },
+ "ST-2.6": {
+  "title": "Square planar",
+  "source": "https://iupac.qmul.ac.uk/drawing/stereo.html#ST26",
+  "year": 2006,
+  "figures": [
+   "STgif/ST26a.gif",
+   "STgif/ST26b.gif",
+   "STgif/ST26c.gif",
+   "STgif/ST26d.gif",
+   "STgif/ST26e.gif",
+   "STgif/ST26f.gif",
+   "STgif/ST26g.gif",
+   "STgif/ST26h.gif",
+   "STgif/ST26i.gif",
+   "STgif/ST26j.gif",
+   "STgif/ST26k.gif",
+   "STgif/ST26l.gif",
+   "STgif/ST26m.gif"
+  ],
+  "references": [
+   "ST-1.1.12"
+  ]
+ },
+ "ST-2.7": {
+  "title": "Square pyramidal",
+  "source": "https://iupac.qmul.ac.uk/drawing/stereo.html#ST27",
+  "year": 2006,
+  "figures": [
+   "STgif/ST27a.gif",
+   "STgif/ST27b.gif",
+   "STgif/ST27c.gif",
+   "STgif/ST27d.gif",
+   "STgif/ST27e.gif",
+   "STgif/ST27f.gif",
+   "STgif/ST27g.gif"
+  ],
+  "references": [
+   "ST-1.1.12"
+  ]
+ },
+ "ST-2.8": {
+  "title": "See-saw",
+  "source": "https://iupac.qmul.ac.uk/drawing/stereo.html#ST28",
+  "year": 2006,
+  "figures": [
+   "STgif/ST28a.gif",
+   "STgif/ST28b.gif",
+   "STgif/ST28c.gif",
+   "STgif/ST28d.gif",
+   "STgif/ST28e.gif",
+   "STgif/ST28f.gif",
+   "STgif/ST28g.gif",
+   "STgif/ST28h.gif",
+   "STgif/ST28i.gif",
+   "STgif/ST28j.gif",
+   "STgif/ST28k.gif",
+   "STgif/ST28l.gif",
+   "STgif/ST28m.gif",
+   "STgif/ST28n.gif",
+   "STgif/ST28o.gif",
+   "STgif/ST28p.gif",
+   "STgif/ST28q.gif",
+   "STgif/ST28r.gif",
+   "STgif/ST28s.gif",
+   "STgif/ST28t.gif",
+   "STgif/ST28u.gif",
+   "STgif/ST28v.gif",
+   "STgif/ST28w.gif",
+   "STgif/ST28x.gif",
+   "STgif/ST28y.gif",
+   "STgif/ST28z.gif",
+   "STgif/ST28aa.gif",
+   "STgif/ST28ab.gif",
+   "STgif/ST28ac.gif",
+   "STgif/ST28ad.gif",
+   "STgif/ST28ae.gif",
+   "STgif/ST28af.gif",
+   "STgif/ST28ag.gif"
+  ],
+  "references": [
+   "ST-1.1.12"
+  ]
+ },
+ "ST-2.9": {
+  "title": "Trigonal bipyramidal",
+  "source": "https://iupac.qmul.ac.uk/drawing/stereo.html#ST29",
+  "year": 2006,
+  "figures": [
+   "STgif/ST29a.gif",
+   "STgif/ST29b.gif",
+   "STgif/ST29c.gif",
+   "STgif/ST29d.gif",
+   "STgif/ST29e.gif",
+   "STgif/ST29f.gif",
+   "STgif/ST29g.gif",
+   "STgif/ST29h.gif",
+   "STgif/ST29i.gif",
+   "STgif/ST29j.gif",
+   "STgif/ST29k.gif",
+   "STgif/ST29l.gif",
+   "STgif/ST29m.gif",
+   "STgif/ST29n.gif",
+   "STgif/ST29o.gif",
+   "STgif/ST29p.gif",
+   "STgif/ST29q.gif",
+   "STgif/ST29r.gif",
+   "STgif/ST29s.gif",
+   "STgif/ST29t.gif"
+  ],
+  "references": []
+ },
+ "ST-2.10": {
+  "title": "Square pyramidal",
+  "source": "https://iupac.qmul.ac.uk/drawing/stereo.html#ST210",
+  "year": 2006,
+  "figures": [
+   "STgif/ST210a.gif",
+   "STgif/ST210b.gif",
+   "STgif/ST210c.gif",
+   "STgif/ST210d.gif",
+   "STgif/ST210e.gif",
+   "STgif/ST210f.gif",
+   "STgif/ST210g.gif",
+   "STgif/ST210h.gif",
+   "STgif/ST210i.gif",
+   "STgif/ST210j.gif",
+   "STgif/ST210k.gif",
+   "STgif/ST210l.gif",
+   "STgif/ST210m.gif",
+   "STgif/ST210n.gif",
+   "STgif/ST210o.gif",
+   "STgif/ST210p.gif",
+   "STgif/ST210q.gif",
+   "STgif/ST210r.gif"
+  ],
+  "references": []
+ },
+ "ST-2.11": {
+  "title": "Octahedral",
+  "source": "https://iupac.qmul.ac.uk/drawing/stereo.html#ST211",
+  "year": 2006,
+  "figures": [
+   "STgif/ST211a.gif",
+   "STgif/ST211b.gif",
+   "STgif/ST211c.gif",
+   "STgif/ST211d.gif",
+   "STgif/ST211e.gif",
+   "STgif/ST211f.gif",
+   "STgif/ST211g.gif",
+   "STgif/ST211h.gif",
+   "STgif/ST211i.gif",
+   "STgif/ST211j.gif",
+   "STgif/ST211k.gif"
+  ],
+  "references": []
+ },
+ "ST-2.12": {
+  "title": "Trigonal prismatic",
+  "source": "https://iupac.qmul.ac.uk/drawing/stereo.html#ST212",
+  "year": 2006,
+  "figures": [
+   "STgif/ST212a.gif",
+   "STgif/ST212b.gif",
+   "STgif/ST212c.gif",
+   "STgif/ST212d.gif",
+   "STgif/ST212e.gif",
+   "STgif/ST212f.gif",
+   "STgif/ST212g.gif",
+   "STgif/ST212h.gif",
+   "STgif/ST212i.gif",
+   "STgif/ST212j.gif",
+   "STgif/ST212k.gif",
+   "STgif/ST212l.gif",
+   "STgif/ST212m.gif",
+   "STgif/ST212n.gif"
+  ],
+  "references": []
+ },
+ "ST-2.13": {
+  "title": "Higher coordination numbers",
+  "source": "https://iupac.qmul.ac.uk/drawing/stereo.html#ST213",
+  "year": 2006,
+  "figures": [
+   "STgif/ST213a.gif"
+  ],
+  "references": []
+ },
+ "ST-3": {
+  "title": "USE OF PERSPECTIVE TO INDICATE CONFIGURATION",
+  "source": "https://iupac.qmul.ac.uk/drawing/stereo.html#ST3",
+  "year": 2006,
+  "figures": [
+   "STgif/ST3a.gif",
+   "STgif/ST3b.gif",
+   "STgif/ST3c.gif"
+  ],
+  "references": []
+ },
+ "ST-3.1": {
+  "title": "Restrictions on perspective drawings",
+  "source": "https://iupac.qmul.ac.uk/drawing/stereo.html#ST31",
+  "year": 2006,
+  "figures": [
+   "STgif/ST31a.gif",
+   "STgif/ST31b.gif",
+   "STgif/ST31c.gif",
+   "STgif/ST31d.gif",
+   "STgif/ST31e.gif",
+   "STgif/ST31f.gif",
+   "STgif/ST31g.gif",
+   "STgif/ST31h.gif",
+   "STgif/ST31i.gif",
+   "STgif/ST31j.gif",
+   "STgif/ST31k.gif"
+  ],
+  "references": []
+ },
+ "ST-3.2": {
+  "title": "Configuration in perspective drawings",
+  "source": "https://iupac.qmul.ac.uk/drawing/stereo.html#ST32",
+  "year": 2006,
+  "figures": [
+   "STgif/ST32a.gif",
+   "STgif/ST32b.gif",
+   "STgif/ST32c.gif",
+   "STgif/ST32d.gif",
+   "STgif/ST32e.gif",
+   "STgif/ST32f.gif",
+   "STgif/ST32g.gif",
+   "STgif/ST32h.gif",
+   "STgif/ST32i.gif",
+   "STgif/ST32j.gif"
+  ],
+  "references": [
+   "ST-0.4",
+   "ST-6"
+  ]
+ },
+ "ST-3.3": {
+  "title": "Use of bold bonds to emphasize perspective",
+  "source": "https://iupac.qmul.ac.uk/drawing/stereo.html#ST33",
+  "year": 2006,
+  "figures": [
+   "STgif/ST33a.gif",
+   "STgif/ST33b.gif",
+   "STgif/ST33c.gif",
+   "STgif/ST33d.gif",
+   "STgif/ST33e.gif",
+   "STgif/ST33f.gif",
+   "STgif/ST33g.gif"
+  ],
+  "references": []
+ },
+ "ST-4": {
+  "title": "DOUBLE-BOND CONFIGURATIONS",
+  "source": "https://iupac.qmul.ac.uk/drawing/stereo.html#ST4",
+  "year": 2006,
+  "figures": [],
+  "references": [
+   "ST-1.5"
+  ]
+ },
+ "ST-4.1": {
+  "title": "Positioning of substituents on double bonds",
+  "source": "https://iupac.qmul.ac.uk/drawing/stereo.html#ST41",
+  "year": 2006,
+  "figures": [
+   "STgif/ST41a.gif",
+   "STgif/ST41b.gif",
+   "STgif/ST41c.gif",
+   "STgif/ST41d.gif",
+   "STgif/ST41e.gif",
+   "STgif/ST41f.gif",
+   "STgif/ST41g.gif",
+   "STgif/ST41h.gif",
+   "STgif/ST41i.gif",
+   "STgif/ST41j.gif",
+   "STgif/ST41k.gif",
+   "STgif/ST41l.gif"
+  ],
+  "references": []
+ },
+ "ST-4.2": {
+  "title": "Other systems with an odd number of consecutive double bonds",
+  "source": "https://iupac.qmul.ac.uk/drawing/stereo.html#ST42",
+  "year": 2006,
+  "figures": [
+   "STgif/ST42a.gif"
+  ],
+  "references": []
+ },
+ "ST-4.3": {
+  "title": "Double bonds in rings",
+  "source": "https://iupac.qmul.ac.uk/drawing/stereo.html#ST43",
+  "year": 2006,
+  "figures": [
+   "STgif/ST43a.gif",
+   "STgif/ST43b.gif",
+   "STgif/ST43c.gif",
+   "STgif/ST43d.gif"
+  ],
+  "references": []
+ },
+ "ST-4.4": {
+  "title": "Double bonds of unspecified configuration",
+  "source": "https://iupac.qmul.ac.uk/drawing/stereo.html#ST44",
+  "year": 2006,
+  "figures": [
+   "STgif/ST44a.gif",
+   "STgif/ST44b.gif",
+   "STgif/ST44c.gif",
+   "STgif/ST44d.gif",
+   "STgif/ST44e.gif",
+   "STgif/ST44f.gif",
+   "STgif/ST44g.gif",
+   "STgif/ST44h.gif",
+   "STgif/ST44i.gif",
+   "STgif/ST44j.gif",
+   "STgif/ST44k.gif",
+   "STgif/ST44l.gif",
+   "STgif/ST44m.gif",
+   "STgif/ST44n.gif",
+   "STgif/ST44o.gif",
+   "STgif/ST44p.gif",
+   "STgif/ST44q.gif",
+   "STgif/ST44r.gif",
+   "STgif/ST44s.gif",
+   "STgif/ST44t.gif",
+   "STgif/ST44u.gif",
+   "STgif/ST44v.gif",
+   "STgif/ST44w.gif",
+   "STgif/ST44x.gif"
+  ],
+  "references": [
+   "ST-0.4"
+  ]
+ },
+ "ST-4.5": {
+  "title": "Double bonds with implicit bonds to substituents",
+  "source": "https://iupac.qmul.ac.uk/drawing/stereo.html#ST45",
+  "year": 2006,
+  "figures": [
+   "STgif/ST45a.gif",
+   "STgif/ST45b.gif",
+   "STgif/ST45c.gif",
+   "STgif/ST45d.gif",
+   "STgif/ST45e.gif"
+  ],
+  "references": []
+ },
+ "ST-5": {
+  "title": "OTHER CONFIGURATIONS",
+  "source": "https://iupac.qmul.ac.uk/drawing/stereo.html#ST5",
+  "year": 2006,
+  "figures": [],
+  "references": []
+ },
+ "ST-5.1": {
+  "title": "Planar chirality",
+  "source": "https://iupac.qmul.ac.uk/drawing/stereo.html#ST51",
+  "year": 2006,
+  "figures": [
+   "STgif/ST51a.gif",
+   "STgif/ST51b.gif",
+   "STgif/ST51c.gif"
+  ],
+  "references": []
+ },
+ "ST-5.2": {
+  "title": "Helicenes",
+  "source": "https://iupac.qmul.ac.uk/drawing/stereo.html#ST52",
+  "year": 2006,
+  "figures": [
+   "STgif/ST52a.gif",
+   "STgif/ST52b.gif",
+   "STgif/ST52c.gif",
+   "STgif/ST52d.gif"
+  ],
+  "references": []
+ },
+ "ST-5.3": {
+  "title": "Möbius bands",
+  "source": "https://iupac.qmul.ac.uk/drawing/stereo.html#ST53",
+  "year": 2006,
+  "figures": [
+   "STgif/ST53a.gif",
+   "STgif/ST53b.gif",
+   "STgif/ST53c.gif",
+   "STgif/ST53d.gif"
+  ],
+  "references": []
+ },
+ "ST-5.4": {
+  "title": "Molecular propellers",
+  "source": "https://iupac.qmul.ac.uk/drawing/stereo.html#ST54",
+  "year": 2006,
+  "figures": [
+   "STgif/ST54a.gif",
+   "STgif/ST54b.gif",
+   "STgif/ST54c.gif",
+   "STgif/ST54d.gif"
+  ],
+  "references": []
+ },
+ "ST-6": {
+  "title": "ENANTIOMERS: MIXTURES AND UNKNOWN ABSOLUTE CONFIGURATIONS",
+  "source": "https://iupac.qmul.ac.uk/drawing/stereo.html#ST6",
+  "year": 2006,
+  "figures": [
+   "STgif/ST6a.gif",
+   "STgif/ST6b.gif",
+   "STgif/ST6c.gif",
+   "STgif/ST6d.gif"
+  ],
+  "references": []
+ },
+ "ST-6.1": {
+  "title": "Representation goals",
+  "source": "https://iupac.qmul.ac.uk/drawing/stereo.html#ST61",
+  "year": 2006,
+  "figures": [],
+  "references": [
+   "ST-0.8"
+  ]
+ },
+ "ST-6.2": {
+  "title": "Absence of indicators indicates configuration as drawn",
+  "source": "https://iupac.qmul.ac.uk/drawing/stereo.html#ST62",
+  "year": 2006,
+  "figures": [],
+  "references": []
+ },
+ "ST-6.3": {
+  "title": "Mixtures should be represented with additional explanatory text",
+  "source": "https://iupac.qmul.ac.uk/drawing/stereo.html#ST63",
+  "year": 2006,
+  "figures": [
+   "STgif/ST63a.gif",
+   "STgif/ST63b.gif",
+   "STgif/ST63c.gif",
+   "STgif/ST63d.gif",
+   "STgif/ST63e.gif",
+   "STgif/ST63f.gif",
+   "STgif/ST63g.gif",
+   "STgif/ST63h.gif"
+  ],
+  "references": []
+ },
+ "ST-6.4": {
+  "title": "Racemic mixtures and other mixtures in known proportions",
+  "source": "https://iupac.qmul.ac.uk/drawing/stereo.html#ST64",
+  "year": 2006,
+  "figures": [
+   "STgif/ST64a.gif",
+   "STgif/ST64b.gif",
+   "STgif/ST64c.gif",
+   "STgif/ST64d.gif",
+   "STgif/ST64e.gif",
+   "STgif/ST64f.gif"
+  ],
+  "references": []
+ },
+ "ST-6.5": {
+  "title": "Avoid use of “racemate” and “relative” as structural labels",
+  "source": "https://iupac.qmul.ac.uk/drawing/stereo.html#ST65",
+  "year": 2006,
+  "figures": [
+   "STgif/ST65a.gif",
+   "STgif/ST65b.gif",
+   "STgif/ST65c.gif",
+   "STgif/ST65d.gif",
+   "STgif/ST65e.gif",
+   "STgif/ST65f.gif"
+  ],
+  "references": [
+   "ST-6.3"
+  ]
+ }
+}

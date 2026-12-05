@@ -1,0 +1,30 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "chemdraw-knowledge-mcp"
+version = "0.1.0"
+description = "A ChemDraw MCP server with a source-linked IUPAC depiction knowledge tree"
+readme = "README.md"
+requires-python = ">=3.11,<3.14"
+dependencies = [
+    "cdxml-toolkit-community[windows] @ git+https://github.com/ZiChenWang114514/chemdraw-skill.git@07c76c4b8af1bf8efff79c87efbb96911cd02e2e#subdirectory=toolkit",
+    "mcp>=1.20,<3",
+    "epam.indigo>=1.30,<2",
+    "networkx>=3.2,<4",
+    "lxml>=5",
+    "numpy>=1.26",
+    "rdkit>=2025.03",
+    "typing-extensions>=4.9",
+]
+
+[project.scripts]
+chemdraw-knowledge-mcp = "chemdraw_server:main"
+
+[tool.setuptools]
+py-modules = ["chemdraw_server"]
+packages = ["iupac_rules"]
+
+[tool.setuptools.package-data]
+iupac_rules = ["sections.json"]
