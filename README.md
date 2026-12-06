@@ -1,20 +1,38 @@
 # ChemDraw Knowledge MCP
 
-Draw an editable ChemDraw reaction scheme, look up the depiction rules that apply to it, and audit the saved CDXML through one Model Context Protocol (MCP) server. The server combines the community CDXML toolkit with an IUPAC knowledge tree, scaffold alignment, and a desktop-independent Indigo reaction preview.
+[![The Taxol reaction poster, based on Scheme 1 on page 4828, points to the same route open in ChemDraw Professional with structures and annotations selected.](docs/images/taxol-paper-to-chemdraw.png)](https://sioc-journal.cn/Jwk_yjhx/EN/article/downloadArticleFile.do?attachType=PDF&id=348942#page=2)
 
-![Phenothiazine and its sulfoxide drawn with the same fused-ring orientation across the reaction arrow](docs/images/phenothiazine-sulfoxidation.png)
+**Turn a reaction on paper into a figure you can edit.** Start with a photo of a hand-drawn reaction, a scanned scheme, or a figure from a paper. The `chemdraw` skill guides image recognition and reconstruction. This MCP server provides the drawing, alignment, and audit tools. Open the resulting **`.cdxml`** in ChemDraw to change a bond, move an arrow, or hide a reagent before exporting the figure.
 
-*Phenothiazine sulfoxidation.* Keeping the fused rings in the same orientation makes the change at sulfur easy to see.
+[Install the server](#installation) · [Get the skills](#recommended-skills) · [Explore the drawing checks](iupac_rules/README.md)
+
+## From a figure to a teaching resource
+
+| For professors | For students |
+| --- | --- |
+| Pull one transformation from a crowded paper figure. Enlarge the intermediate, move the conditions above the arrow, and export a PNG for your lecture slides. Keep the CDXML for next semester’s edits. | Turn a notebook photo into a reaction card. Hide the reagent or product for the front, then export the completed scheme for the back. |
+
+**Try it with your own image.** After setup, attach a photo or paper figure to your agent and ask:
+
+> Rebuild the attached reaction as editable ChemDraw CDXML. Compare each bond, wedge, charge, and label with the source and flag anything you cannot read. Save the complete scheme, then make a flashcard copy with the product hidden.
+
+For multi-step schemes, the skill works from individual structure crops and reconstructs the arrows, conditions, and labels. Check the saved drawing against the original before using it in class. The skill’s default DECIMER command sends structure crops to a hosted recognition service. [Image reconstruction guide](https://github.com/ZiChenWang114514/chemdraw-skill/blob/07c76c4b8af1bf8efff79c87efbb96911cd02e2e/skill/chemdraw/references/image-visual-review.md)
+
+### Inside the Taxol banner
+
+The poster follows **Scheme 1 on printed page 4828** of Dongyu Sun and Hanfeng Ding’s *Asymmetric Total Synthesis of Taxol*, *Chinese Journal of Organic Chemistry* **2021**, *41*, 4827–4829. The arrow leads to the supplied ChemDraw Professional screenshot. Its blue selections show that individual structures and annotations can be edited. [View the source page (PDF, p. 2)](https://sioc-journal.cn/Jwk_yjhx/EN/article/downloadArticleFile.do?attachType=PDF&id=348942#page=2) · [Highlight and figure listing](https://doi.org/10.6023/cjoc202100089)
+
+The original synthesis was reported by Hu, Y.-J.; Gu, C.-C.; Wang, X.-F.; Min, L.; Li, C.-C. *Asymmetric Total Synthesis of Taxol*. *Journal of the American Chemical Society* **2021**, *143* (42), 17862–17870. [Original research article](https://doi.org/10.1021/jacs.1c09637)
 
 ## What the knowledge tree adds
 
-The tree indexes **229 sections** of the IUPAC recommendations on chemical structure diagrams and stereochemistry. A lookup starts with the features of a molecule or drawing and returns applicable rule IDs, short guidance, exceptions, and links to the original sections. The agent can then request a particular source passage or publisher figure. Rule lookup and CDXML audits work offline. Fetching a source passage or publisher image requires internet access.
+The tree indexes **229 sections** of the IUPAC recommendations on chemical structure diagrams and stereochemistry. A lookup starts with the features of a molecule or drawing and returns relevant guidance, exceptions, and links. Rule lookup and CDXML audits work offline. The agent can fetch a source passage or publisher figure when it needs more context.
 
-In the maintainer’s local test runs, this approach substantially reduced token use and improved the quality of generated figures. These are qualitative observations. For a reproducible measure of retrieval scope, `get_applicable_rules` returned **six records for each scheme shown here**, including guidance on fused rings for phenothiazine and charge placement for pyridine N-oxide. The repository includes no controlled token or image-quality benchmark.
+![Phenothiazine and its sulfoxide with the fused rings aligned across the reaction arrow](docs/images/phenothiazine-sulfoxidation.png)
 
-![Pyridine N-oxidation with the positive charge on nitrogen and the negative charge on oxygen](docs/images/pyridine-n-oxidation.png)
+For **phenothiazine sulfoxidation**, `get_applicable_rules` returned six records, including guidance on fused rings. The scaffold check passed. The enzyme label (object `1134`) had only a text anchor in the source file, so the audit left its arrow clearance for visual review.
 
-*Pyridine N-oxidation.* The ring keeps its orientation while the product shows both formal charges. The scaffold check passed for both examples. In the source drawings, the enzyme labels above the arrows had only text anchors, so the audit left their clearance for visual review. Those labels are object `1134` in the phenothiazine scheme and `1062` in the pyridine scheme.
+In the maintainer’s local test runs, retrieving just the applicable guidance substantially reduced token use and improved figure quality. These observations are qualitative. The six-record result measures retrieval scope.
 
 ## Installation
 
@@ -31,7 +49,9 @@ $server = (Resolve-Path .\.venv\Scripts\chemdraw-knowledge-mcp.exe).Path
 codex mcp add chemdraw-knowledge -- $server
 ```
 
-**macOS or Linux**
+<details>
+<summary><strong>macOS or Linux</strong></summary>
+
 
 ```sh
 git clone https://github.com/wadud-abbasi/chemdraw-knowledge-mcp.git
@@ -41,13 +61,15 @@ python3.12 -m venv .venv
 codex mcp add chemdraw-knowledge -- "$PWD/.venv/bin/chemdraw-knowledge-mcp"
 ```
 
+</details>
+
 Open a new Codex session and ask it to call `get_applicable_rules` with `{"smiles":"c1ccccc1"}`. The result should include `GR-3.3.1`, the section on simple rings. In another MCP client, configure a single **stdio** server with the absolute path to the same executable as its command and an empty argument list. Use absolute paths for input and output drawings. On Windows, if native rendering cannot locate ChemDraw, set `CHEMDRAW_EXE` in the MCP server environment to the full path of the activated executable.
 
 ## Recommended skills
 
 | Skill | When to install it |
 | --- | --- |
-| [chemdraw](https://github.com/ZiChenWang114514/chemdraw-skill/tree/07c76c4b8af1bf8efff79c87efbb96911cd02e2e/skill/chemdraw) | Start here for creating and editing structures, generating reaction schemes, and checking saved figures. |
+| [chemdraw](https://github.com/ZiChenWang114514/chemdraw-skill/tree/07c76c4b8af1bf8efff79c87efbb96911cd02e2e/skill/chemdraw) | Install this for image and handwriting reconstruction, editable reaction schemes, and saved-figure review. |
 | [chemdraw-figures](https://github.com/ZiChenWang114514/chemdraw-skill/tree/07c76c4b8af1bf8efff79c87efbb96911cd02e2e/skill/chemdraw-figures) | Add this companion for publication figures. It provides 97 editable examples with source DOIs and measured journal and research-group styles. |
 
 The upstream installer installs both skills. From a directory beside this checkout, run the following with Python 3.12. The `agents` target installs to the user’s shared Agent Skills directory. Omit `--apply` to preview the destinations.
@@ -80,4 +102,4 @@ The original server integration, knowledge-tree code, and validators in this rep
 - **Hiu Fung Kevin Lee** created the original CDXML toolkit that powers structure and reaction handling. [Original cdxml-toolkit](https://github.com/leehiufung911/cdxml-toolkit)
 - **Zichen Wang (ZiChenWang114514)** maintains the community toolkit and created the **chemdraw** and **chemdraw-figures** skills. Original toolkit code carries Lee’s MIT license. Wang’s community additions carry PolyForm Strict 1.0.0, and the upstream project specifies CC BY-NC-ND 4.0 for its authored documentation and related materials. The installer fetches the toolkit from upstream. [ChemDraw Skill licensing](https://github.com/ZiChenWang114514/chemdraw-skill/blob/07c76c4b8af1bf8efff79c87efbb96911cd02e2e/LICENSE) · [Toolkit notices](https://github.com/ZiChenWang114514/chemdraw-skill/blob/07c76c4b8af1bf8efff79c87efbb96911cd02e2e/toolkit/NOTICE.md)
 - **IUPAC** published the depiction recommendations, prepared for publication by **Jonathan Brecher**, with web editions prepared by **G. P. Moss**. Each indexed rule links to the original. The validators and local layout thresholds are this project’s implementation. [Structure diagrams (2008)](https://iupac.qmul.ac.uk/drawing/drawing.html) · [Stereochemistry (2006)](https://iupac.qmul.ac.uk/drawing/stereo.html)
-- **Abdul Wadud Abbasi** maintains this integration, the depiction knowledge tree, and the drawing audits. The two PNGs above are selected outputs from local pharmaceutical chemistry test runs.
+- **Abdul Wadud Abbasi** maintains this integration, the depiction knowledge tree, and the drawing audits. The phenothiazine example comes from a local pharmaceutical chemistry test run. The Taxol banner combines the supplied poster and ChemDraw screenshot. Source publications are credited above.
