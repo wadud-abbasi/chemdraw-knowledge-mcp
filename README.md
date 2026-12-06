@@ -91,6 +91,19 @@ The knowledge tree indexes these two IUPAC HTML editions, prepared for publicati
 
 [Rule lookup and audit reference](iupac_rules/README.md)
 
+## Methods and software references
+
+The first IUPAC server used the standalone FastMCP package to expose Python functions as tools. The published server registers those functions on the community CDXML toolkit’s existing server, so one local process handles both drawing and rule lookup. The pinned toolkit selects the official Python SDK’s `FastMCP` class on SDK 1.x and `MCPServer` on SDK 2.x. [FastMCP tool registration](https://gofastmcp.com/docs/servers/tools) · [SDK selection in the pinned toolkit](https://github.com/ZiChenWang114514/chemdraw-skill/blob/07c76c4b8af1bf8efff79c87efbb96911cd02e2e/toolkit/cdxml_toolkit/mcp_server/_compat.py) · [Server entry point](chemdraw_server.py)
+
+| Method | How this project uses it | References |
+| --- | --- | --- |
+| MCP transport and testing | The client launches the server over standard input and output. The integration test opens an SDK client session, discovers tools, creates a drawing, and audits the saved file. | [MCP transport specification](https://modelcontextprotocol.io/specification/2025-11-25/basic/transports) · [Official Python SDK](https://github.com/modelcontextprotocol/python-sdk) · [Integration test](tests/test_server.py) |
+| Rule indexing | A build script extracts section anchors, figures, and cross-references from the IUPAC HTML editions. A NetworkX directed multigraph connects those records to drawing features and exceptions. | [Index builder](iupac_rules/build_index.py) · [Rule graph](iupac_rules/graph.py) · [NetworkX multidigraphs](https://networkx.org/documentation/stable/reference/classes/multidigraph.html) |
+| Scaffold matching and depiction | The orientation check uses mapped atoms when available. RDKit substructure matching and a bounded maximum-common-substructure search provide fallback correspondences. Constrained 2D depiction places mapped product atoms against a reference scaffold. | [RDKit common-substructure search](https://rdkit.org/docs/source/rdkit.Chem.rdFMCS.html) · [RDKit depiction API](https://rdkit.org/docs/source/rdkit.Chem.rdDepictor.html) · [Implementation](iupac_rules/scaffold.py) |
+| Rotation measurement and CDXML editing | The alignment code centers corresponding coordinates and uses a NumPy complex inner product to estimate rotation and fit error. For an existing drawing, lxml updates coordinates in a new CDXML file while retaining atom and bond IDs. | [NumPy inner product](https://numpy.org/doc/stable/reference/generated/numpy.vdot.html) · [lxml element trees](https://lxml.de/tutorial.html) · [CDXML alignment](iupac_rules/align_cdxml.py) |
+| Reaction previews | EPAM Indigo reads a CDXML reaction and renders a PNG without desktop ChemDraw. The toolkit’s native rendering tool is available when the original ChemDraw layout and annotations matter. | [Indigo API](https://lifescience.opensource.epam.com/indigo/api/index.html) · [Preview implementation](chemdraw_server.py) |
+| Image recognition | The companion skill uses DECIMER to recognize structures in cropped images before reconstructing the reaction scheme. Rajan et al. describe the optical recognition method in *Nature Communications* **14**, 5045 (2023). | [DECIMER.ai paper](https://doi.org/10.1038/s41467-023-40782-0) · [Companion skill workflow](https://github.com/ZiChenWang114514/chemdraw-skill/blob/07c76c4b8af1bf8efff79c87efbb96911cd02e2e/skill/chemdraw/references/image-visual-review.md) |
+
 ## Credits and license
 
 Hiu Fung Kevin Lee created the original CDXML toolkit. Zichen Wang maintains the community toolkit and created both ChemDraw skills. [Original toolkit](https://github.com/leehiufung911/cdxml-toolkit) · [Skills and upstream licenses](https://github.com/ZiChenWang114514/chemdraw-skill/blob/07c76c4b8af1bf8efff79c87efbb96911cd02e2e/LICENSE)
